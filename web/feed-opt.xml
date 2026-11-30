@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-11-28">
+<price date="2026-11-30">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="2">Батарейки, акумулятори та зарядні пристрої</category>
@@ -567,7 +567,7 @@
       <price_rrc>1349.00</price_rrc>
       <price>944.28</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/48/26934073298333_+83fafb5010.jpg</picture>
         <picture>https://extel.com.ua/content/images/48/29401498532799_+3c4f0340be.jpg</picture>
@@ -1612,7 +1612,7 @@
       <price_rrc>429.00</price_rrc>
       <price>293.28</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/9/37054287113367_+cd4c2ababe.jpg</picture>
         <picture>https://extel.com.ua/content/images/9/35754149954598_+051e0265e0.jpg</picture>
@@ -2242,7 +2242,7 @@
       <price_rrc>1399.00</price_rrc>
       <price>979.32</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/33/18353192306946_+1a77aa4caa.jpg</picture>
         <picture>https://extel.com.ua/content/images/33/98778831193439_+99d4ec2ae1.jpg</picture>
@@ -3445,7 +3445,7 @@
       <price_rrc>1099.00</price_rrc>
       <price>769.32</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/41/88477821653192_+e9ff174d54.jpg</picture>
         <picture>https://extel.com.ua/content/images/41/24283723964099_+f534afb71d.jpg</picture>
@@ -4698,7 +4698,7 @@
       <price_rrc>799.00</price_rrc>
       <price>559.32</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/42/21904783382062_+37265c9518.jpg</picture>
         <picture>https://extel.com.ua/content/images/42/82820361303559_+d0c2b61258.jpg</picture>
@@ -5176,7 +5176,7 @@
       <price_rrc>1699.00</price_rrc>
       <price>1189.32</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/27/46658237095962_+7ffd346cf1.jpg</picture>
         <picture>https://extel.com.ua/content/images/27/45752791415804_+99ba5e6367.jpg</picture>
@@ -6340,7 +6340,7 @@
       <price_rrc>2899.00</price_rrc>
       <price>2029.32</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/1/62723669975741_+446cfbf82b.jpg</picture>
         <picture>https://extel.com.ua/content/images/1/27866657724055_+5d9a847523.jpg</picture>
@@ -6415,7 +6415,7 @@
       <price_rrc>899.00</price_rrc>
       <price>629.28</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/3/34131039057072_+29e40b007c.jpg</picture>
         <picture>https://extel.com.ua/content/images/3/85429795213058_+93ca76c11a.jpg</picture>
@@ -6740,7 +6740,7 @@
       <price_rrc>1099.00</price_rrc>
       <price>769.32</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/26/18814396700052_+b55a52c89c.jpg</picture>
         <picture>https://extel.com.ua/content/images/26/67315024175362_+ee8b14d8f0.jpg</picture>
