@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-11-30">
+<price date="2026-12-01">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="2">Батарейки, акумулятори та зарядні пристрої</category>
@@ -3259,7 +3259,7 @@
       <price_rrc>2399.00</price_rrc>
       <price>1967.16</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/31/26795302537507_+ef28a91343.jpg</picture>
         <picture>https://extel.com.ua/content/images/31/84970804761639_+55226c3a43.jpg</picture>
@@ -3357,7 +3357,7 @@
       <price_rrc>839.00</price_rrc>
       <price>687.96</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/11/90354372660719_+24e534f78f.jpg</picture>
         <picture>https://extel.com.ua/content/images/11/35347898963633_+e58abf2f3d.jpg</picture>
@@ -6798,7 +6798,7 @@
       <price_rrc>209.00</price_rrc>
       <price>171.36</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/45/21064017544613_+4311208927.jpg</picture>
         <picture>https://extel.com.ua/content/images/45/99148702521002_+160c275439.jpg</picture>
@@ -7802,7 +7802,7 @@
       <price_rrc>549.00</price_rrc>
       <price>450.18</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/45/termometr-hihrometr-tsyfrovyi-emos-e0114n-58545195521069_+4f74bc3d95.jpg</picture>
         <picture>https://extel.com.ua/content/images/45/termometr-hihrometr-tsyfrovyi-emos-e0114n-88180152578369_+c50039ad7f.jpg</picture>
