@@ -785,8 +785,14 @@ function buildCatMapFlat(products){
 
 /* ══════════ Availability ══════════ */
 function availStr(raw){
-  const v=String(raw||'').toLowerCase();
-  const ok=v.includes('наявн')||v==='1'||v==='true';
+  const v=String(raw||'').toLowerCase().trim();
+  // Заперечення спершу: «Немає в наявності» теж містить «наявн», тому
+  // наявність рахуємо тільки якщо НЕ починається з «нема»/«відсут» і т.п.
+  const no = v.includes('нема')||v.includes('відсут')||v.includes('отсут')||
+             v.includes('под заказ')||v.includes('під замов')||v.includes('очіку')||
+             v==='0'||v==='false'||v==='ні'||v==='нет'||v==='no';
+  const ok = !no && (v.includes('наявн')||v.includes('в наличии')||v.includes('склад')||
+             v==='1'||v==='true'||v==='так'||v==='да'||v==='yes'||v==='+');
   const fmt=document.getElementById('cfgAvail').value;
   if(fmt==='bool') return ok?'true':'false';
   if(fmt==='int')  return ok?'1':'0';
