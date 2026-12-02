@@ -55,7 +55,7 @@
     <category id="86">Антени</category>
   </categories>
   <offers>
-    <offer id="P5531" available="true" group_id="15">
+    <offer id="P5531" available="false" group_id="15">
       <article>P5531</article>
       <name><![CDATA[Розумна WIFI розетка EMOS GoSmart P5531]]></name>
       <brand>EMOS</brand>
@@ -314,7 +314,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P09225" available="true" group_id="11">
+    <offer id="P09225" available="false" group_id="11">
       <article>P09225</article>
       <name><![CDATA[Мережевий подовжувач на котушці Emos P09225 4 розетки 25 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -542,7 +542,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P19510" available="true" group_id="11">
+    <offer id="P19510" available="false" group_id="11">
       <article>P19510</article>
       <name><![CDATA[Мережевий подовжувач на котушці Emos P19510 4 розетки 10 м 1 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -568,7 +568,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P19625" available="true" group_id="11">
+    <offer id="P19625" available="false" group_id="11">
       <article>P19625</article>
       <name><![CDATA[Мережевий подовжувач на котушці Emos P19625 4 розетки 25 м 3х2,5 мм² гума 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -625,7 +625,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01303" available="true" group_id="12">
+    <offer id="P01303" available="false" group_id="12">
       <article>P01303</article>
       <name><![CDATA[Мережевий подовжувач Emos P01303 1 розетка 3 м 0,75 мм²]]></name>
       <brand>EMOS</brand>
@@ -644,7 +644,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01305" available="true" group_id="12">
+    <offer id="P01305" available="false" group_id="12">
       <article>P01305</article>
       <name><![CDATA[Мережевий подовжувач Emos P01305 1 розетка 5 м 0,75 мм²]]></name>
       <brand>EMOS</brand>
@@ -736,7 +736,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01810" available="true" group_id="12">
+    <offer id="P01810" available="false" group_id="12">
       <article>P01810</article>
       <name><![CDATA[Мережевий подовжувач Emos P01810 1 розетка 10 м 1,5 мм² IP44 гума/неопрен 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -759,7 +759,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01810R" available="true" group_id="12">
+    <offer id="P01810R" available="false" group_id="12">
       <article>P01810R</article>
       <name><![CDATA[Мережевий подовжувач Emos P01810R 1 розетка 10 м 2,5 мм² IP44 гума/неопрен]]></name>
       <brand>EMOS</brand>
@@ -782,7 +782,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01820" available="true" group_id="12">
+    <offer id="P01820" available="false" group_id="12">
       <article>P01820</article>
       <name><![CDATA[Мережевий подовжувач Emos P01820 1 розетка 20 м 1,5 мм² IP44 гума/неопрен 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -828,7 +828,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01830" available="true" group_id="12">
+    <offer id="P01830" available="false" group_id="12">
       <article>P01830</article>
       <name><![CDATA[Мережевий подовжувач Emos P01830 1 розетка 30 м 1,5 мм² IP44 гума/неопрен 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -851,7 +851,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0221U" available="true" group_id="12">
+    <offer id="P0221U" available="false" group_id="12">
       <article>P0221U</article>
       <name><![CDATA[Мережевий подовжувач Emos P0221U 2 розетки 1,5 м 1,5 мм² USB-A USB-C 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -875,7 +875,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0321" available="true" group_id="12">
+    <offer id="P0321" available="false" group_id="12">
       <article>P0321</article>
       <name><![CDATA[Мережевий подовжувач Emos P0321 3 розетки 1,5 м 1,0 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1040,7 +1040,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0701" available="true" group_id="12">
+    <offer id="P0701" available="false" group_id="12">
       <article>P0701</article>
       <name><![CDATA[Мережевий подовжувач Emos P0701 2 розетки 10 м 1,5 мм² IP44 гума 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1086,7 +1086,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1321" available="true" group_id="12">
+    <offer id="P1321" available="false" group_id="12">
       <article>P1321</article>
       <name><![CDATA[Мережевий подовжувач Emos P1321 3 розетки 1,5 м 1,0 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1109,7 +1109,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1321R" available="true" group_id="12">
+    <offer id="P1321R" available="false" group_id="12">
       <article>P1321R</article>
       <name><![CDATA[Мережевий подовжувач Emos P1321R 3 розетки 1,5 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1136,7 +1136,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1322" available="true" group_id="12">
+    <offer id="P1322" available="false" group_id="12">
       <article>P1322</article>
       <name><![CDATA[Мережевий подовжувач Emos P1322 3 розетки 2 м 1,0 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1186,7 +1186,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1325R" available="true" group_id="12">
+    <offer id="P1325R" available="false" group_id="12">
       <article>P1325R</article>
       <name><![CDATA[Мережевий подовжувач Emos P1325R 3 розетки 5 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1212,7 +1212,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P14201" available="true" group_id="12">
+    <offer id="P14201" available="false" group_id="12">
       <article>P14201</article>
       <name><![CDATA[Мережевий подовжувач Emos P14201 4 розетки 10 м 1,5 мм² гума/неопрен 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1261,7 +1261,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1423R" available="true" group_id="12">
+    <offer id="P1423R" available="false" group_id="12">
       <article>P1423R</article>
       <name><![CDATA[Мережевий подовжувач Emos P1423R 4 розетки 3 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1286,7 +1286,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P14251" available="true" group_id="12">
+    <offer id="P14251" available="false" group_id="12">
       <article>P14251</article>
       <name><![CDATA[Мережевий подовжувач Emos P14251, 4 розетки, 5 м, 1,5 мм² гума/неопрен 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1335,7 +1335,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1521" available="true" group_id="12">
+    <offer id="P1521" available="false" group_id="12">
       <article>P1521</article>
       <name><![CDATA[Мережевий подовжувач Emos P1521 5 розеток 1,4 м 1,0 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1385,7 +1385,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1523R" available="true" group_id="12">
+    <offer id="P1523R" available="false" group_id="12">
       <article>P1523R</article>
       <name><![CDATA[Мережевий подовжувач Emos P1523R 5 розеток 3 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1457,7 +1457,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1625R" available="true" group_id="12">
+    <offer id="P1625R" available="false" group_id="12">
       <article>P1625R</article>
       <name><![CDATA[Мережевий подовжувач Emos P1625R 6 розеток 5 м 1,5 мм²]]></name>
       <brand>EMOS</brand>
@@ -1481,7 +1481,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC1321" available="true" group_id="12">
+    <offer id="PC1321" available="false" group_id="12">
       <article>PC1321</article>
       <name><![CDATA[Мережевий подовжувач Emos PС1321 3 розетки 1,5 м 1,0 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1521,7 +1521,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC1425R" available="true" group_id="12">
+    <offer id="PC1425R" available="false" group_id="12">
       <article>PC1425R</article>
       <name><![CDATA[Мережевий подовжувач Emos PC1425R 4 розетки 5 м 16 А 3680 Вт 3х1.5 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1545,7 +1545,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC1521R" available="true" group_id="12">
+    <offer id="PC1521R" available="false" group_id="12">
       <article>PC1521R</article>
       <name><![CDATA[Мережевий подовжувач Emos PC1521R 5 розеток 1,5 м 16 А 3680 Вт 3х1.5 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1569,7 +1569,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC01301" available="true" group_id="12">
+    <offer id="PC01301" available="false" group_id="12">
       <article>PC01301</article>
       <name><![CDATA[Мережевий подовжувач EMOS PC01301 1 розеткa 1,5 м]]></name>
       <brand>EMOS</brand>
@@ -1592,7 +1592,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC01303" available="true" group_id="12">
+    <offer id="PC01303" available="false" group_id="12">
       <article>PC01303</article>
       <name><![CDATA[Мережевий подовжувач EMOS PC01303 1 розеткa 3 м]]></name>
       <brand>EMOS</brand>
@@ -1615,7 +1615,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC0123R" available="true" group_id="12">
+    <offer id="PC0123R" available="false" group_id="12">
       <article>PC0123R</article>
       <name><![CDATA[Мережевий подовжувач EMOS PC0123R 1 розетка 3 м 16 А 3680 Вт 3х1.5 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1637,7 +1637,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC0125R" available="true" group_id="12">
+    <offer id="PC0125R" available="false" group_id="12">
       <article>PC0125R</article>
       <name><![CDATA[Мережевий подовжувач EMOS PC0125R 1 розетка 5 м 16 А 3680 Вт 3х1.5 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1752,7 +1752,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5532" available="true" group_id="15">
+    <offer id="P5532" available="false" group_id="15">
       <article>P5532</article>
       <name><![CDATA[Розумна вологозахищена WIFI розетка EMOS P5532 GoSmart IP44]]></name>
       <brand>EMOS</brand>
@@ -1783,7 +1783,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5533" available="true" group_id="15">
+    <offer id="P5533" available="false" group_id="15">
       <article>P5533</article>
       <name><![CDATA[Розумна розетка EMOS P5533 GoSmart ZigBee 3.0]]></name>
       <brand>EMOS</brand>
@@ -1810,7 +1810,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5534" available="true" group_id="15">
+    <offer id="P5534" available="false" group_id="15">
       <article>P5534</article>
       <name><![CDATA[Розумна вологозахищена розетка EMOS P5534 GoSmart ZigBee 3.0 IP44]]></name>
       <brand>EMOS</brand>
@@ -1840,7 +1840,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0055E" available="true" group_id="16">
+    <offer id="P0055E" available="false" group_id="16">
       <article>P0055E</article>
       <name><![CDATA[Універсальний адаптер для подорожей EMOS P0055E (USA,GB,J,CN,AU=ШУКО)]]></name>
       <brand>EMOS</brand>
@@ -1939,7 +1939,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0047" available="true" group_id="17">
+    <offer id="P0047" available="false" group_id="17">
       <article>P0047</article>
       <name><![CDATA[Розетка EMOS P0047 біла з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1985,7 +1985,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0050" available="true" group_id="17">
+    <offer id="P0050" available="false" group_id="17">
       <article>P0050</article>
       <name><![CDATA[Вилка гумова IP44 чорна шуко EMOS P0050]]></name>
       <brand>EMOS</brand>
@@ -2008,7 +2008,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0063" available="true" group_id="17">
+    <offer id="P0063" available="false" group_id="17">
       <article>P0063</article>
       <name><![CDATA[Адаптер з вимикачем мережевий EMOS P0063]]></name>
       <brand>EMOS</brand>
@@ -2098,7 +2098,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0420" available="true" group_id="17">
+    <offer id="P0420" available="false" group_id="17">
       <article>P0420</article>
       <name><![CDATA[Колодка EMOS P0420, 4 розетки, 16 A з заземленням]]></name>
       <brand>EMOS</brand>
@@ -2150,7 +2150,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="B0532B" available="true" group_id="18">
+    <offer id="B0532B" available="false" group_id="18">
       <article>B0532B</article>
       <name><![CDATA[Павербанк EMOS B0532B 22,5W/20 000mAh, чорний, PD20W]]></name>
       <brand>EMOS</brand>
@@ -2180,7 +2180,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="B0561B" available="true" group_id="18">
+    <offer id="B0561B" available="false" group_id="18">
       <article>B0561B</article>
       <name><![CDATA[Повербанк EMOS B0561B 100 W 27 000mAh чорний]]></name>
       <brand>EMOS</brand>
@@ -2272,7 +2272,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="B9655" available="true" group_id="19">
+    <offer id="B9655" available="false" group_id="19">
       <article>B9655</article>
       <name><![CDATA[Акумуляторна батарея EMOS B9655, AGM, 12V, 18Ah, L1]]></name>
       <brand>EMOS</brand>
@@ -2370,7 +2370,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="N0322" available="true" group_id="24">
+    <offer id="N0322" available="false" group_id="24">
       <article>N0322</article>
       <name><![CDATA[Універсальний тестер батарей EMOS N0322 із дисплеєм]]></name>
       <brand>EMOS</brand>
@@ -2791,7 +2791,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P2314" available="true" group_id="33">
+    <offer id="P2314" available="false" group_id="33">
       <article>P2314</article>
       <name><![CDATA[Ліхтар акумуляторний Emos P2314 210 Lm 1800 mAh]]></name>
       <brand>EMOS</brand>
@@ -2824,7 +2824,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P2315" available="true" group_id="33">
+    <offer id="P2315" available="false" group_id="33">
       <article>P2315</article>
       <name><![CDATA[Ліхтар пошуковий акумуляторний EMOS P2315 700 лм, 370 м, 3600 мА·год]]></name>
       <brand>EMOS</brand>
@@ -2931,7 +2931,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P3120" available="true" group_id="34">
+    <offer id="P3120" available="false" group_id="34">
       <article>P3120</article>
       <name><![CDATA[Ліхтар акумуляторний Emos P3120 300 Lm 700 mAh Li-Ion метал фокус]]></name>
       <brand>EMOS</brand>
@@ -2965,7 +2965,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P3121" available="true" group_id="34">
+    <offer id="P3121" available="false" group_id="34">
       <article>P3121</article>
       <name><![CDATA[Ліхтар акумуляторний Emos P3121 1200 Lm 2200 mAh метал фокус]]></name>
       <brand>EMOS</brand>
@@ -3133,7 +3133,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4719" available="true" group_id="34">
+    <offer id="P4719" available="false" group_id="34">
       <article>P4719</article>
       <name><![CDATA[Лiхтар лампа LED Emos P4719 90 Lm Li-Ion 400 mAh пластик]]></name>
       <brand>EMOS</brand>
@@ -3217,7 +3217,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4540" available="true" group_id="35">
+    <offer id="P4540" available="false" group_id="35">
       <article>P4540</article>
       <name><![CDATA[Ліхтар акумуляторний Emos P4540 750 Lm 2000 mAh Li-Ion пластик]]></name>
       <brand>EMOS</brand>
@@ -3251,7 +3251,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4533" available="true" group_id="36">
+    <offer id="P4533" available="false" group_id="36">
       <article>P4533</article>
       <name><![CDATA[Ліхтар прожектор акумуляторний Emos P4533 1000 Lm 4400 mAh]]></name>
       <brand>EMOS</brand>
@@ -3315,7 +3315,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4543" available="true" group_id="36">
+    <offer id="P4543" available="false" group_id="36">
       <article>P4543</article>
       <name><![CDATA[Лiхтар акумуляторний Emos P4543 1200 Lm Li-Ion 2000 mAh пластик]]></name>
       <brand>EMOS</brand>
@@ -3349,7 +3349,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P3114" available="true" group_id="34">
+    <offer id="P3114" available="false" group_id="34">
       <article>P3114</article>
       <name><![CDATA[Ліхтар ручний Emos P3114 330 Lm 3xAAA метал фокус]]></name>
       <brand>EMOS</brand>
@@ -3371,7 +3371,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P3115" available="true" group_id="34">
+    <offer id="P3115" available="false" group_id="34">
       <article>P3115</article>
       <name><![CDATA[Ліхтар ручний Emos P3115 500 Lm 4xAAA метал фокус]]></name>
       <brand>EMOS</brand>
@@ -3393,7 +3393,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P3861" available="true" group_id="34">
+    <offer id="P3861" available="false" group_id="34">
       <article>P3861</article>
       <name><![CDATA[Лiхтар ручний Emos P3861 20 Lm 2×AA пластик гума]]></name>
       <brand>EMOS</brand>
@@ -3466,7 +3466,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P3521" available="true" group_id="37">
+    <offer id="P3521" available="false" group_id="37">
       <article>P3521</article>
       <name><![CDATA[Лiхтар налобний Emos P3521 85 Lm 3×AAА пластик]]></name>
       <brand>EMOS</brand>
@@ -3551,7 +3551,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P3537" available="true" group_id="37">
+    <offer id="P3537" available="false" group_id="37">
       <article>P3537</article>
       <name><![CDATA[Лiхтар налобний Emos P3537 110 Lm 3×AAА пластик]]></name>
       <brand>EMOS</brand>
@@ -3639,7 +3639,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P3543" available="true" group_id="37">
+    <offer id="P3543" available="false" group_id="37">
       <article>P3543</article>
       <name><![CDATA[Ліхтар дитячий акумуляторний налобний Emos P3543 80 Lm Li-Pol 500 mAh]]></name>
       <brand>EMOS</brand>
@@ -3929,7 +3929,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="GS41151" available="true" group_id="81">
+    <offer id="GS41151" available="false" group_id="81">
       <article>GS41151</article>
       <name><![CDATA[Фотодатчик сутінків EMOS GS41151 1800 Вт IP65 для вуличного освітлення]]></name>
       <brand>EMOS</brand>
@@ -3963,7 +3963,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="GS15117" available="true" group_id="81">
+    <offer id="GS15117" available="false" group_id="81">
       <article>GS15117</article>
       <name><![CDATA[Датчик руху EMOS GS15117 PIR IP20 1200 Вт]]></name>
       <brand>EMOS</brand>
@@ -3997,7 +3997,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="ZN1110" available="true" group_id="42">
+    <offer id="ZN1110" available="false" group_id="42">
       <article>ZN1110</article>
       <name><![CDATA[Світлодіодний аварійний світильник EMOS ZN1110 3W 3h IP65]]></name>
       <brand>EMOS</brand>
@@ -4110,7 +4110,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="Z7904" available="true" group_id="45">
+    <offer id="Z7904" available="false" group_id="45">
       <article>Z7904</article>
       <name><![CDATA[LED лампа для рослин EMOS Z7904 7W з таймером]]></name>
       <brand>EMOS</brand>
@@ -4183,7 +4183,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="Z7902" available="true" group_id="45">
+    <offer id="Z7902" available="false" group_id="45">
       <article>Z7902</article>
       <name><![CDATA[Світлодіодна LED лампа для рослин EMOS Z7902 для приміщень з таймером та димером]]></name>
       <brand>EMOS</brand>
@@ -4217,7 +4217,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="Z7905" available="true" group_id="45">
+    <offer id="Z7905" available="false" group_id="45">
       <article>Z7905</article>
       <name><![CDATA[Світлодіодна LED лампа для рослин EMOS Z7905 для приміщень з таймером]]></name>
       <brand>EMOS</brand>
@@ -4253,7 +4253,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4722" available="true" group_id="44">
+    <offer id="P4722" available="false" group_id="44">
       <article>P4722</article>
       <name><![CDATA[Нічник LED EMOS P4722 30 Лм 3× AAA]]></name>
       <brand>EMOS</brand>
@@ -4407,7 +4407,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0121" available="true" group_id="47">
+    <offer id="E0121" available="false" group_id="47">
       <article>E0121</article>
       <name><![CDATA[Термометр EMOS E0121]]></name>
       <brand>EMOS</brand>
@@ -4437,7 +4437,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0422" available="true" group_id="47">
+    <offer id="E0422" available="false" group_id="47">
       <article>E0422</article>
       <name><![CDATA[Термометр EMOS E0422]]></name>
       <brand>EMOS</brand>
@@ -4467,7 +4467,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0522" available="true" group_id="47">
+    <offer id="E0522" available="false" group_id="47">
       <article>E0522</article>
       <name><![CDATA[Цифровий термометр-гігрометр EMOS E0522]]></name>
       <brand>EMOS</brand>
@@ -4498,7 +4498,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E6210" available="true" group_id="47">
+    <offer id="E6210" available="false" group_id="47">
       <article>E6210</article>
       <name><![CDATA[Цифровий термометр з гігрометром EMOS E6210]]></name>
       <brand>EMOS</brand>
@@ -4528,7 +4528,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0042" available="true" group_id="47">
+    <offer id="E0042" available="false" group_id="47">
       <article>E0042</article>
       <name><![CDATA[Бездротовий термометр EMOS E0042]]></name>
       <brand>EMOS</brand>
@@ -4554,7 +4554,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0558P" available="true" group_id="47">
+    <offer id="E0558P" available="false" group_id="47">
       <article>E0558P</article>
       <name><![CDATA[Цифровий термометр Emos E0558P]]></name>
       <brand>EMOS</brand>
@@ -4587,7 +4587,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0558W" available="true" group_id="47">
+    <offer id="E0558W" available="false" group_id="47">
       <article>E0558W</article>
       <name><![CDATA[Бездротовий цифровий термометр Emos E0558W]]></name>
       <brand>EMOS</brand>
@@ -4673,7 +4673,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="M0391" available="true" group_id="52">
+    <offer id="M0391" available="false" group_id="52">
       <article>M0391</article>
       <name><![CDATA[Мультиметр цифровий EMOS M0391 з щупом]]></name>
       <brand>EMOS</brand>
@@ -4737,7 +4737,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="M0003B" available="true" group_id="53">
+    <offer id="M0003B" available="false" group_id="53">
       <article>M0003B</article>
       <name><![CDATA[Тестер наявності напруги EMOS M0003B АС/DC6-400В CATIII]]></name>
       <brand>EMOS</brand>
@@ -4988,7 +4988,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5604" available="true" group_id="79">
+    <offer id="P5604" available="false" group_id="79">
       <article>P5604</article>
       <name><![CDATA[Терморегулятор EMOS P5604 дротовий кімнатний ручний]]></name>
       <brand>EMOS</brand>
@@ -5110,7 +5110,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P56S11" available="true" group_id="79">
+    <offer id="P56S11" available="false" group_id="79">
       <article>P56S11</article>
       <name><![CDATA[Терморегулятор програмований EMOS P56S11 кімнатний бездротовий WiFi]]></name>
       <brand>EMOS</brand>
@@ -5142,7 +5142,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P56601SH" available="true" group_id="84">
+    <offer id="P56601SH" available="false" group_id="84">
       <article>P56601SH</article>
       <name><![CDATA[Розетковий терморегулятор EMOS P56601SH 2-в-1 з цифровим таймером і Wi-Fi]]></name>
       <brand>EMOS</brand>
@@ -5214,7 +5214,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P56402" available="true" group_id="61">
+    <offer id="P56402" available="false" group_id="61">
       <article>P56402</article>
       <name><![CDATA[Сигналізація чадного газу EMOS P56402]]></name>
       <brand>EMOS</brand>
@@ -5270,7 +5270,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P56500S" available="true" group_id="61">
+    <offer id="P56500S" available="false" group_id="61">
       <article>P56500S</article>
       <name><![CDATA[Датчик диму GoSmart TS380C-HW з WiFi P56500S]]></name>
       <brand>EMOS</brand>
@@ -5308,7 +5308,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P56S01F" available="true" group_id="79">
+    <offer id="P56S01F" available="false" group_id="79">
       <article>P56S01F</article>
       <name><![CDATA[Терморегулятор для теплої підлоги EMOS P56S01F Wi-Fi OpenTherm програмований]]></name>
       <brand>EMOS</brand>
@@ -5444,7 +5444,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5623" available="true" group_id="79">
+    <offer id="P5623" available="false" group_id="79">
       <article>P5623</article>
       <name><![CDATA[Цифровий кімнатний бездротовий терморегулятор EMOS P5623 з Wi-Fi для керування опаленням]]></name>
       <brand>EMOS</brand>
@@ -5541,7 +5541,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="ZG132S" available="true" group_id="67">
+    <offer id="ZG132S" available="false" group_id="67">
       <article>ZG132S</article>
       <name><![CDATA[Світлодіодний сонячний прожектор EMOS ZG132S 1500 лм IP54 4000K]]></name>
       <brand>EMOS</brand>
@@ -5573,7 +5573,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="ZG151S" available="true" group_id="67">
+    <offer id="ZG151S" available="false" group_id="67">
       <article>ZG151S</article>
       <name><![CDATA[Світлодіодний сонячний світильник EMOS ZG151S 220 лм IP65 4000K]]></name>
       <brand>EMOS</brand>
@@ -5639,7 +5639,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="ZD1322" available="true" group_id="65">
+    <offer id="ZD1322" available="false" group_id="65">
       <article>ZD1322</article>
       <name><![CDATA[Світильник точковий LED EMOS ZD1322, 13 Вт, 800 лм, 4000 К]]></name>
       <brand>EMOS</brand>
@@ -6046,7 +6046,7 @@
       <url>https://extel.com.ua/bezdrotovyi-dvernyi-dzvinok-emos-p5727n-220v/</url>
       <warranty>12</warranty>
     </offer>
-    <offer id="P19515" available="true" group_id="11">
+    <offer id="P19515" available="false" group_id="11">
       <article>P19515</article>
       <name><![CDATA[Мережевий подовжувач на котушці Emos P19515 4 розетки 15 м 1 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -6074,7 +6074,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0120R" available="true" group_id="12">
+    <offer id="P0120R" available="false" group_id="12">
       <article>P0120R</article>
       <name><![CDATA[Мережевий подовжувач Emos P0120R 1 розеткa 10 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -6096,7 +6096,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01225R" available="true" group_id="12">
+    <offer id="P01225R" available="false" group_id="12">
       <article>P01225R</article>
       <name><![CDATA[Мережевий подовжувач Emos P01225R 1 розетка 25 м 1,5 мм²]]></name>
       <brand>EMOS</brand>
@@ -6118,7 +6118,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01230R" available="true" group_id="12">
+    <offer id="P01230R" available="false" group_id="12">
       <article>P01230R</article>
       <name><![CDATA[Мережевий подовжувач Emos P01230R 1 розетка 30 м 1,5 мм²]]></name>
       <brand>EMOS</brand>
@@ -6165,7 +6165,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P14231" available="true" group_id="12">
+    <offer id="P14231" available="false" group_id="12">
       <article>P14231</article>
       <name><![CDATA[Мережевий подовжувач Emos P14231 4 розетки 3 м 1,5 мм² гума/неопрен 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -6190,7 +6190,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5822" available="true" group_id="14">
+    <offer id="P5822" available="false" group_id="14">
       <article>P5822</article>
       <name><![CDATA[Ватметр Emos P5822 3680 Вт із заземленням]]></name>
       <brand>EMOS</brand>
@@ -6244,7 +6244,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="B9675" available="true" group_id="19">
+    <offer id="B9675" available="false" group_id="19">
       <article>B9675</article>
       <name><![CDATA[Акумуляторна батарея EMOS B9675, AGM, 12V, 9Ah, fast 6,3mm]]></name>
       <brand>EMOS</brand>
@@ -6301,7 +6301,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4714" available="true" group_id="34">
+    <offer id="P4714" available="false" group_id="34">
       <article>P4714</article>
       <name><![CDATA[Ліхтар акумуляторний Emos P4714 750 Lm 400 mAh Li-pol метал]]></name>
       <brand>EMOS</brand>
@@ -6327,7 +6327,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E6018" available="true" group_id="46">
+    <offer id="E6018" available="false" group_id="46">
       <article>E6018</article>
       <name><![CDATA[Метеостанція EMOS E6018 бездротова цифрова]]></name>
       <brand>EMOS</brand>
@@ -6390,7 +6390,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="M0503N" available="true" group_id="47">
+    <offer id="M0503N" available="false" group_id="47">
       <article>M0503N</article>
       <name><![CDATA[Термометр безконтактний цифровий інфрачервоний EMOS M0503N]]></name>
       <brand>EMOS</brand>
@@ -6425,7 +6425,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="M0501N" available="true" group_id="53">
+    <offer id="M0501N" available="false" group_id="53">
       <article>M0501N</article>
       <name><![CDATA[Мультидетектор EMOS M0501N]]></name>
       <brand>EMOS</brand>
@@ -6453,7 +6453,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="M0400N" available="true" group_id="52">
+    <offer id="M0400N" available="false" group_id="52">
       <article>M0400N</article>
       <name><![CDATA[Мультиметр кліщовий EMOS M0400N цифровий з вимірювальними щупами, 400 А, 600 В]]></name>
       <brand>EMOS</brand>
@@ -6486,7 +6486,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="S4001" available="true" group_id="54">
+    <offer id="S4001" available="false" group_id="54">
       <article>S4001</article>
       <name><![CDATA[Комплект вимірювальних щупів EMOS S4001]]></name>
       <brand>EMOS</brand>
@@ -6504,7 +6504,7 @@
       <url>https://extel.com.ua/komplekt-vymiriuvalnykh-shchupiv-emos-s4001/</url>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5603R" available="true" group_id="79">
+    <offer id="P5603R" available="false" group_id="79">
       <article>P5603R</article>
       <name><![CDATA[Т ерморегулятор EMOS P5603R ручний дротовий кімнатний]]></name>
       <brand>EMOS</brand>
@@ -6534,7 +6534,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="ZG121S" available="true" group_id="67">
+    <offer id="ZG121S" available="false" group_id="67">
       <article>ZG121S</article>
       <name><![CDATA[Світлодіодний сонячний прожектор EMOS ZG121S 1000 лм IP54 4000K]]></name>
       <brand>EMOS</brand>
@@ -6566,7 +6566,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="ZG161S" available="true" group_id="67">
+    <offer id="ZG161S" available="false" group_id="67">
       <article>ZG161S</article>
       <name><![CDATA[Світлодіодний сонячний світильник EMOS ZG161S 350 лм IP65 4000K]]></name>
       <brand>EMOS</brand>
@@ -6598,7 +6598,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5731" available="true" group_id="75">
+    <offer id="P5731" available="false" group_id="75">
       <article>P5731</article>
       <name><![CDATA[Бездротовий дзвінок EMOS P5731 180м 220V]]></name>
       <brand>EMOS</brand>
@@ -6734,7 +6734,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P08650W" available="true" group_id="11">
+    <offer id="P08650W" available="false" group_id="11">
       <article>P08650W</article>
       <name><![CDATA[Мережевий подовжувач на котушці Emos P08650W 4 розетки 50 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -6790,7 +6790,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0121" available="true" group_id="12">
+    <offer id="P0121" available="false" group_id="12">
       <article>P0121</article>
       <name><![CDATA[Мережевий подовжувач Emos P0121 1 розеткa 1,4 м 1,0 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -6810,7 +6810,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01215R" available="true" group_id="12">
+    <offer id="P01215R" available="false" group_id="12">
       <article>P01215R</article>
       <name><![CDATA[Мережевий подовжувач Emos P01215R 1 розетка 15 м 1,5 мм²]]></name>
       <brand>EMOS</brand>
@@ -6833,7 +6833,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0122" available="true" group_id="12">
+    <offer id="P0122" available="false" group_id="12">
       <article>P0122</article>
       <name><![CDATA[Мережевий подовжувач Emos P0122 1 розеткa 2 м 1,0 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -6945,7 +6945,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0325R" available="true" group_id="12">
+    <offer id="P0325R" available="false" group_id="12">
       <article>P0325R</article>
       <name><![CDATA[Мережевий подовжувач Emos P0325R 3 розетки 5 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -7020,7 +7020,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0525R" available="true" group_id="12">
+    <offer id="P0525R" available="false" group_id="12">
       <article>P0525R</article>
       <name><![CDATA[Мережевий подовжувач Emos P0525R 5 розеток 5 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -7091,7 +7091,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1523FC" available="true" group_id="12">
+    <offer id="P1523FC" available="false" group_id="12">
       <article>P1523FC</article>
       <name><![CDATA[Мережевий подовжувач Emos P1523FC 5 розеток 3 м 1,5 мм² USB-A USB-C 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -7123,7 +7123,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1525R" available="true" group_id="12">
+    <offer id="P1525R" available="false" group_id="12">
       <article>P1525R</article>
       <name><![CDATA[Мережевий подовжувач Emos P1525R 5 розеток 5 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -7149,7 +7149,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1621R" available="true" group_id="12">
+    <offer id="P1621R" available="false" group_id="12">
       <article>P1621R</article>
       <name><![CDATA[Мережевий подовжувач Emos P1621R 6 розеток 1,5 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -7220,7 +7220,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC0121R" available="true" group_id="12">
+    <offer id="PC0121R" available="false" group_id="12">
       <article>PC0121R</article>
       <name><![CDATA[Мережевий подовжувач EMOS PC0121R 1 розеткa 1,5 м 16 А 3680 Вт 3х1.5 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -7265,7 +7265,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P00252N" available="true" group_id="17">
+    <offer id="P00252N" available="false" group_id="17">
       <article>P00252N</article>
       <name><![CDATA[Мережевий розгалужувач EMOS P00252N на 2 розетки із заземленням]]></name>
       <brand>EMOS</brand>
@@ -7428,7 +7428,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="B0560B" available="true" group_id="18">
+    <offer id="B0560B" available="false" group_id="18">
       <article>B0560B</article>
       <name><![CDATA[Повербанк EMOS B0560B 65 W 20 000mAh чорний]]></name>
       <brand>EMOS</brand>
@@ -7456,7 +7456,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="F61516" available="true" group_id="30">
+    <offer id="F61516" available="false" group_id="30">
       <article>F61516</article>
       <name><![CDATA[Ізоляційна стрічка EMOS F61516 PVC 15 мм /10 м жовта]]></name>
       <brand>EMOS</brand>
@@ -7481,7 +7481,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P3214" available="true" group_id="34">
+    <offer id="P3214" available="false" group_id="34">
       <article>P3214</article>
       <name><![CDATA[Лiхтар акумуляторний Emos P3214 150 Lm Li-Ion 1200 mAh пласт.]]></name>
       <brand>EMOS</brand>
@@ -7581,7 +7581,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="G1120" available="true" group_id="81">
+    <offer id="G1120" available="false" group_id="81">
       <article>G1120</article>
       <name><![CDATA[Датчик руху EMOS G1120 PIR IP44 W 1200W білий]]></name>
       <brand>EMOS</brand>
@@ -7663,7 +7663,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0352" available="true" group_id="46">
+    <offer id="E0352" available="false" group_id="46">
       <article>E0352</article>
       <name><![CDATA[Бездротова цифрова метеостанція EMOS E0352]]></name>
       <brand>EMOS</brand>
@@ -7693,7 +7693,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E8620" available="true" group_id="46">
+    <offer id="E8620" available="false" group_id="46">
       <article>E8620</article>
       <name><![CDATA[Метеостанція EMOS E8620 бездротова цифрова]]></name>
       <brand>EMOS</brand>
@@ -7759,7 +7759,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E8647W" available="true" group_id="46">
+    <offer id="E8647W" available="false" group_id="46">
       <article>E8647W</article>
       <name><![CDATA[Бездротова цифрова метеостанція Emos E8647W]]></name>
       <brand>EMOS</brand>
@@ -7794,7 +7794,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0114N" available="true" group_id="47">
+    <offer id="E0114N" available="false" group_id="47">
       <article>E0114N</article>
       <name><![CDATA[Термометр-гігрометр EMOS E0114N цифровий]]></name>
       <brand>EMOS</brand>
@@ -7827,7 +7827,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E8625" available="true" group_id="46">
+    <offer id="E8625" available="false" group_id="46">
       <article>E8625</article>
       <name><![CDATA[Метеостанція з бездротовим датчиком EMOS E8625]]></name>
       <brand>EMOS</brand>
@@ -7894,7 +7894,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="EV029" available="true" group_id="82">
+    <offer id="EV029" available="false" group_id="82">
       <article>EV029</article>
       <name><![CDATA[Кухонні ваги EMOS EV029 цифрові, чорні]]></name>
       <brand>EMOS</brand>
@@ -7929,7 +7929,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="M0003BN" available="true" group_id="53">
+    <offer id="M0003BN" available="false" group_id="53">
       <article>M0003BN</article>
       <name><![CDATA[Тестер наявності напруги EMOS M0003BN АС/DC6-400В CATIII]]></name>
       <brand>EMOS</brand>
@@ -7959,7 +7959,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P56211" available="true" group_id="79">
+    <offer id="P56211" available="false" group_id="79">
       <article>P56211</article>
       <name><![CDATA[Цифровий терморегулятор EMOS P56211 кімнатний бездротовий з Wi-Fi]]></name>
       <brand>EMOS</brand>
@@ -7994,7 +7994,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5630S" available="true" group_id="83">
+    <offer id="P5630S" available="false" group_id="83">
       <article>P5630S</article>
       <name><![CDATA[Розумна цифрова термоголовка Emos P5630S з бездротовим керуванням ZigBee]]></name>
       <brand>EMOS</brand>
@@ -8036,7 +8036,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P56400S" available="true" group_id="61">
+    <offer id="P56400S" available="false" group_id="61">
       <article>P56400S</article>
       <name><![CDATA[Сигналізатор CO GoSmart TCS0101W з WiFi P56400S]]></name>
       <brand>EMOS</brand>
@@ -8071,7 +8071,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P56503X" available="true" group_id="61">
+    <offer id="P56503X" available="false" group_id="61">
       <article>P56503X</article>
       <name><![CDATA[Датчик диму Emos P56503X]]></name>
       <brand>EMOS</brand>
@@ -8184,7 +8184,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="ZS2833" available="true" group_id="68">
+    <offer id="ZS2833" available="false" group_id="68">
       <article>ZS2833</article>
       <name><![CDATA[Прожектор з акумулятором EMOS ZS2833 50W 4950Lm 6500K Li-Ion 15000mAh IP54]]></name>
       <brand>EMOS</brand>
@@ -8223,7 +8223,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="ZM4123" available="true" group_id="85">
+    <offer id="ZM4123" available="false" group_id="85">
       <article>ZM4123</article>
       <name><![CDATA[Стельовий світлодіодний світильник EMOS ZM4123 квадратний 15 Вт тепло-білий IP54]]></name>
       <brand>EMOS</brand>
@@ -8244,7 +8244,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5734" available="true" group_id="75">
+    <offer id="P5734" available="false" group_id="75">
       <article>P5734</article>
       <name><![CDATA[Бездротовий дверний дзвінок EMOS P5734]]></name>
       <brand>EMOS</brand>
