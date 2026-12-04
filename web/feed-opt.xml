@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-12-03">
+<price date="2026-12-04">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="2">Батарейки, акумулятори та зарядні пристрої</category>
@@ -594,7 +594,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0041" available="true" group_id="47">
+    <offer id="E0041" available="false" group_id="47">
       <article>E0041</article>
       <name_ua><![CDATA[Цифровий термометр EMOS E0041 з проводним датчиком]]></name_ua>
       <name_ru><![CDATA[Цифровой термометр EMOS E0041 с проводным датчиком]]></name_ru>
@@ -603,7 +603,7 @@
       <price_rrc>499.00</price_rrc>
       <price>349.32</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/41/54126850410780_+8225640179.jpg</picture>
         <picture>https://extel.com.ua/content/images/41/87914252460051_+e38ee817c9.jpg</picture>
@@ -987,7 +987,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5526N" available="true" group_id="14">
+    <offer id="P5526N" available="false" group_id="14">
       <article>P5526N</article>
       <name_ua><![CDATA[Таймер розетка Emos P5526N механічний 16 А 3680 Вт ІР44]]></name_ua>
       <name_ru><![CDATA[Таймер розетка Emos P5526N механический 16 А 3680 Вт ІР44]]></name_ru>
@@ -996,7 +996,7 @@
       <price_rrc>399.00</price_rrc>
       <price>279.3</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/23/72789683470412_+23ff4b8fde.jpg</picture>
         <picture>https://extel.com.ua/content/images/23/39834529427267_+ceca0b0c54.jpg</picture>
@@ -1429,7 +1429,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0345" available="true" group_id="47">
+    <offer id="E0345" available="false" group_id="47">
       <article>E0345</article>
       <name_ua><![CDATA[Цифровий термометр-гігрометр EMOS E0345]]></name_ua>
       <name_ru><![CDATA[Цифровой термометр-гигрометр EMOS E0345]]></name_ru>
@@ -1438,7 +1438,7 @@
       <price_rrc>499.00</price_rrc>
       <price>349.32</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/50/68264258948763_+5cf949611d.jpg</picture>
         <picture>https://extel.com.ua/content/images/50/36535118144747_+64f0e69c4c.jpg</picture>
@@ -1693,7 +1693,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="P1523CU" available="true" group_id="12">
+    <offer id="P1523CU" available="false" group_id="12">
       <article>P1523CU</article>
       <name_ua><![CDATA[Мережевий подовжувач Emos P1523CU 5 розеток 3 м 1,5 мм² USB-A USB-C 16 А 3680 Вт вимикач, з заземленням]]></name_ua>
       <name_ru><![CDATA[Сетевой удлинитель Emos P1523CU 5 розеток 3 м 1,5 мм² USB-A USB-C 16 А 3680 Вт выключатель, с заземлением]]></name_ru>
@@ -1702,7 +1702,7 @@
       <price_rrc>1099.00</price_rrc>
       <price>769.32</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/32/78712169212784_+1033050404.jpg</picture>
         <picture>https://extel.com.ua/content/images/32/94364739351904_+63e8fa5586.jpg</picture>
@@ -4020,7 +4020,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01810R" available="true" group_id="12">
+    <offer id="P01810R" available="false" group_id="12">
       <article>P01810R</article>
       <name_ua><![CDATA[Мережевий подовжувач Emos P01810R 1 розетка 10 м 2,5 мм² IP44 гума/неопрен]]></name_ua>
       <name_ru><![CDATA[Сетевой удлинитель Emos P01810R 1 розетка 10 м 2,5 мм² IP44 резина/неопрен]]></name_ru>
@@ -4029,7 +4029,7 @@
       <price_rrc>2449.00</price_rrc>
       <price>1714.32</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/13/37382566101212_+74a942877f.jpg</picture>
         <picture>https://extel.com.ua/content/images/13/14553917466079_+6d745ee2d7.jpg</picture>
@@ -9194,7 +9194,7 @@
       <name_ru><![CDATA[Светодиодный фонарик EMOS P4726 с чехлом и пакетами пластиковый 25 лм 3× LR44]]></name_ru>
       <brand>EMOS</brand>
       <categoryId>34</categoryId>
-      <price_rrc>0.00</price_rrc>
+      <price_rrc>229</price_rrc>
       <currencyId>грн</currencyId>
       <available>В наявності</available>
       <pictures>
