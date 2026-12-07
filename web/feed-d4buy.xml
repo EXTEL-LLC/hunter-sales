@@ -556,7 +556,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="E8610" available="true" group_id="46">
+    <offer id="E8610" available="false" group_id="46">
       <article>E8610</article>
       <name_ua><![CDATA[Бездротова цифрова Метеостанція EMOS E8610]]></name_ua>
       <name_ru><![CDATA[Беспроводная цифровая метеостанция EMOS E8610]]></name_ru>
@@ -565,7 +565,7 @@
       <price_rrc>3999.00</price_rrc>
       <price>3039.24</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/22/21753394181481_+7e01d811b7.jpg</picture>
         <picture>https://extel.com.ua/content/images/22/21360755875937_+78e5366c58.jpg</picture>
