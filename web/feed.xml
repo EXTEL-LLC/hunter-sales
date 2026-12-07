@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-12-04">
+<price date="2026-12-07">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="2">Батарейки, акумулятори та зарядні пристрої</category>
@@ -130,7 +130,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P082251" available="true" group_id="11">
+    <offer id="P082251" available="false" group_id="11">
       <article>P082251</article>
       <name><![CDATA[Мережевий подовжувач на котушці Emos P082251 4 розетки 25 м 1,0 мм² гума з заземленням]]></name>
       <brand>EMOS</brand>
@@ -138,7 +138,7 @@
       <price_rrc>3649.00</price_rrc>
       <price>3211.14</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/47/39877659405273_+47c5c050c9.jpg</picture>
         <picture>https://extel.com.ua/content/images/47/54461576888962_+ac34832970.jpg</picture>
@@ -277,7 +277,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="B9656" available="true" group_id="19">
+    <offer id="B9656" available="false" group_id="19">
       <article>B9656</article>
       <name><![CDATA[Акумуляторна батарея EMOS B9656, AGM, 12V, 12Ah, fast 6,3mm]]></name>
       <brand>EMOS</brand>
@@ -285,7 +285,7 @@
       <price_rrc>1399.00</price_rrc>
       <price>1147.2</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/5/91072438740184_+183e9d329f.jpg</picture>
         <picture>https://extel.com.ua/content/images/5/80686658123102_+cc9b28bfa8.jpg</picture>
@@ -808,7 +808,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P00292" available="true" group_id="17">
+    <offer id="P00292" available="false" group_id="17">
       <article>P00292</article>
       <name><![CDATA[Мережева розетка з вимикачем EMOS P00292 16A 250V IP44 одинарна]]></name>
       <brand>EMOS</brand>
@@ -816,7 +816,7 @@
       <price_rrc>299.00</price_rrc>
       <price>233.22</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/28/52081439764998_+83dc390cec.jpg</picture>
         <picture>https://extel.com.ua/content/images/28/72480018382653_+5ea1f5cadf.jpg</picture>
@@ -1514,7 +1514,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E8614" available="true" group_id="46">
+    <offer id="E8614" available="false" group_id="46">
       <article>E8614</article>
       <name><![CDATA[Бездротова цифрова Метеостанція EMOS E8614]]></name>
       <brand>EMOS</brand>
@@ -1522,7 +1522,7 @@
       <price_rrc>3599.00</price_rrc>
       <price>2951.16</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/23/84709567582845_+302d56d0cd.jpg</picture>
         <picture>https://extel.com.ua/content/images/23/40979453312753_+ae05e0afa5.jpg</picture>
@@ -1547,7 +1547,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P3215" available="true" group_id="34">
+    <offer id="P3215" available="false" group_id="34">
       <article>P3215</article>
       <name><![CDATA[Лiхтар акумуляторний Emos P3215 80 Lm Li-Ion 800 mAh]]></name>
       <brand>EMOS</brand>
@@ -1555,7 +1555,7 @@
       <price_rrc>319.00</price_rrc>
       <price>261.6</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/25/68335503665545_+399a0baee2.jpg</picture>
         <picture>https://extel.com.ua/content/images/25/97524393072527_+d1fc7ddf51.jpg</picture>
@@ -6413,7 +6413,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC1425R" available="true" group_id="12">
+    <offer id="PC1425R" available="false" group_id="12">
       <article>PC1425R</article>
       <name><![CDATA[Мережевий подовжувач Emos PC1425R 4 розетки 5 м 16 А 3680 Вт 3х1.5 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -6421,7 +6421,7 @@
       <price_rrc>739.00</price_rrc>
       <price>576.42</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/8/88969210730207_+522aa23759.jpg</picture>
         <picture>https://extel.com.ua/content/images/8/96251111236632_+806112a39d.jpg</picture>
@@ -8708,7 +8708,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="ZG112S" available="true" group_id="67">
+    <offer id="ZG112S" available="false" group_id="67">
       <article>ZG112S</article>
       <name><![CDATA[Світлодіодний сонячний прожектор EMOS ZG112S 1300 лм IP54 4000K]]></name>
       <brand>EMOS</brand>
@@ -8716,7 +8716,7 @@
       <price_rrc>1249.00</price_rrc>
       <price>1024.2</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/12/62895040549819_+77cb037fba.jpg</picture>
         <picture>https://extel.com.ua/content/images/12/80219755188808_+36f26f1301.jpg</picture>
