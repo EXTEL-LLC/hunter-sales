@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-12-09">
+<price date="2026-12-11">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="2">Батарейки, акумулятори та зарядні пристрої</category>
@@ -520,7 +520,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="E8010" available="true" group_id="46">
+    <offer id="E8010" available="false" group_id="46">
       <article>E8010</article>
       <name_ua><![CDATA[Метеостанція EMOS E8010 бездротова цифрова з вбудованим бездротовим QI зарядним пристроєм]]></name_ua>
       <name_ru><![CDATA[Метеостанция EMOS E8010 беспроводная цифровая со встроенным беспроводным QI зарядным устройством]]></name_ru>
@@ -529,7 +529,7 @@
       <price_rrc>2849.00</price_rrc>
       <price>1994.28</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/19/51214765658652_+0c8fce29c3.jpg</picture>
         <picture>https://extel.com.ua/content/images/19/11300326288497_+30c8ec382f.jpg</picture>
@@ -1037,7 +1037,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4545" available="true" group_id="35">
+    <offer id="P4545" available="false" group_id="35">
       <article>P4545</article>
       <name_ua><![CDATA[Ліхтар акумуляторний Emos P4545 1000 Lm Li-Ion 2600 mAh ABS пластик]]></name_ua>
       <name_ru><![CDATA[Фонарь аккумуляторный Emos P4545 1000 Lm Li-Ion 2600 mAh ABS пластик]]></name_ru>
@@ -1046,7 +1046,7 @@
       <price_rrc>2199.00</price_rrc>
       <price>1539.3</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/43/likhtar-led-emos-p4545-1000lm-li-ion-2600-mah-ruchn.humaplast.-54663502943536_+c19d3e3fcf.jpg</picture>
         <picture>https://extel.com.ua/content/images/43/likhtar-led-emos-p4545-1000lm-li-ion-2600-mah-ruchn.humaplast.-54158558651235_+0f80cab922.jpg</picture>
@@ -1845,7 +1845,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="GS11111" available="true" group_id="81">
+    <offer id="GS11111" available="false" group_id="81">
       <article>GS11111</article>
       <name_ua><![CDATA[Датчик руху Emos GS11111 PIR IP20 1200 W]]></name_ua>
       <name_ru><![CDATA[Датчик движения Emos GS11111 PIR IP20 1200 W]]></name_ru>
@@ -1854,7 +1854,7 @@
       <price_rrc>399.00</price_rrc>
       <price>279.3</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/44/datchyk-rukhu-emos-gs11111-pir-ip20-1200-w-53411761214878_+fb951052e9.jpg</picture>
         <picture>https://extel.com.ua/content/images/44/datchyk-rukhu-emos-gs11111-pir-ip20-1200-w-83966618107207_+15533c2c3f.jpg</picture>
@@ -2079,7 +2079,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="B9674" available="true" group_id="19">
+    <offer id="B9674" available="false" group_id="19">
       <article>B9674</article>
       <name_ua><![CDATA[Акумуляторна батарея EMOS B9674, AGM, 12V, 7,2Ah, fast 6,3mm]]></name_ua>
       <name_ru><![CDATA[Аккумуляторная батарея EMOS B9674, AGM, 12V, 7,2Ah, fast 6,3mm]]></name_ru>
@@ -2088,7 +2088,7 @@
       <price_rrc>1149.00</price_rrc>
       <price>804.3</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/9/78128218566712_+907dafe275.jpg</picture>
         <picture>https://extel.com.ua/content/images/9/11626436150374_+0449d53d15.jpg</picture>
@@ -2665,7 +2665,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="ZS2833" available="true" group_id="68">
+    <offer id="ZS2833" available="false" group_id="68">
       <article>ZS2833</article>
       <name_ua><![CDATA[Прожектор з акумулятором EMOS ZS2833 50W 4950Lm 6500K Li-Ion 15000mAh IP54]]></name_ua>
       <name_ru><![CDATA[Прожектор с аккумулятором EMOS ZS2833 50W 4950Lm 6500K Li-Ion 15000mAh IP54]]></name_ru>
@@ -2674,7 +2674,7 @@
       <price_rrc>4299.00</price_rrc>
       <price>3009.3</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/21/91776233837343_+6be831d7f9.jpg</picture>
         <picture>https://extel.com.ua/content/images/21/33642886766512_+00cd2c4d6f.jpg</picture>
@@ -4020,7 +4020,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01810R" available="false" group_id="12">
+    <offer id="P01810R" available="true" group_id="12">
       <article>P01810R</article>
       <name_ua><![CDATA[Мережевий подовжувач Emos P01810R 1 розетка 10 м 2,5 мм² IP44 гума/неопрен]]></name_ua>
       <name_ru><![CDATA[Сетевой удлинитель Emos P01810R 1 розетка 10 м 2,5 мм² IP44 резина/неопрен]]></name_ru>
@@ -4029,7 +4029,7 @@
       <price_rrc>2449.00</price_rrc>
       <price>1714.32</price>
       <currencyId>грн</currencyId>
-      <available>Немає в наявності</available>
+      <available>В наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/13/37382566101212_+74a942877f.jpg</picture>
         <picture>https://extel.com.ua/content/images/13/14553917466079_+6d745ee2d7.jpg</picture>
@@ -9219,7 +9219,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="P01210R" available="true" group_id="12">
+    <offer id="P01210R" available="false" group_id="12">
       <article>P01210R</article>
       <name_ua><![CDATA[Мережевий подовжувач Emos P01210R 1 розетка 10 м 1,5 мм²]]></name_ua>
       <name_ru><![CDATA[Сетевой удлинитель Emos P01210R 1 розетка 10 м 1,5 мм²]]></name_ru>
@@ -9228,7 +9228,7 @@
       <price_rrc>1099.00</price_rrc>
       <price>769.32</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/28/98648335444905_+6f9eb699a0.jpg</picture>
         <picture>https://extel.com.ua/content/images/28/37034153022599_+2756ed550d.jpg</picture>
