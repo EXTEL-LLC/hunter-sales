@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-12-11">
+<price date="2026-12-14">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="2">Батарейки, акумулятори та зарядні пристрої</category>
@@ -370,7 +370,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4702" available="true" group_id="34">
+    <offer id="P4702" available="false" group_id="34">
       <article>P4702</article>
       <name><![CDATA[Лiхтар ручний Emos P4702 75 Lm 3×AAA пластик фокус]]></name>
       <brand>EMOS</brand>
@@ -378,7 +378,7 @@
       <price_rrc>329.00</price_rrc>
       <price>269.76</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/44/44423597493860_+43653fd68b.jpg</picture>
         <picture>https://extel.com.ua/content/images/44/64456280933104_+9291dc5907.jpg</picture>
@@ -1419,7 +1419,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E8647W" available="true" group_id="46">
+    <offer id="E8647W" available="false" group_id="46">
       <article>E8647W</article>
       <name><![CDATA[Бездротова цифрова метеостанція Emos E8647W]]></name>
       <brand>EMOS</brand>
@@ -1427,7 +1427,7 @@
       <price_rrc>1599.00</price_rrc>
       <price>1311.18</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/37/bezdrotova-tsyfrova-meteostantsiia-emos-e8647w-45234280198474_+bdfa2c93ee.jpg</picture>
         <picture>https://extel.com.ua/content/images/37/bezdrotova-tsyfrova-meteostantsiia-emos-e8647w-75907053440707_+0080653479.jpg</picture>
@@ -1790,7 +1790,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="GS11111" available="false" group_id="81">
+    <offer id="GS11111" available="true" group_id="81">
       <article>GS11111</article>
       <name><![CDATA[Датчик руху Emos GS11111 PIR IP20 1200 W]]></name>
       <brand>EMOS</brand>
@@ -1798,7 +1798,7 @@
       <price_rrc>399.00</price_rrc>
       <price>327.18</price>
       <currencyId>грн</currencyId>
-      <available>Немає в наявності</available>
+      <available>В наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/44/datchyk-rukhu-emos-gs11111-pir-ip20-1200-w-53411761214878_+fb951052e9.jpg</picture>
         <picture>https://extel.com.ua/content/images/44/datchyk-rukhu-emos-gs11111-pir-ip20-1200-w-83966618107207_+15533c2c3f.jpg</picture>
@@ -1819,7 +1819,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0352" available="true" group_id="46">
+    <offer id="E0352" available="false" group_id="46">
       <article>E0352</article>
       <name><![CDATA[Бездротова цифрова метеостанція EMOS E0352]]></name>
       <brand>EMOS</brand>
@@ -1827,7 +1827,7 @@
       <price_rrc>1399.00</price_rrc>
       <price>1147.2</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/1/24345954755376_+3d1980b006.jpg</picture>
         <picture>https://extel.com.ua/content/images/1/67856618392718_+a39995e13f.jpg</picture>
@@ -1849,7 +1849,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC1421R" available="true" group_id="12">
+    <offer id="PC1421R" available="false" group_id="12">
       <article>PC1421R</article>
       <name><![CDATA[Мережевий подовжувач Emos PC1421R 4 розетки 1,5 м 1,5 мм²]]></name>
       <brand>EMOS</brand>
@@ -1857,7 +1857,7 @@
       <price_rrc>379.00</price_rrc>
       <price>310.8</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/6/51182068718566_+0ad3f350d7.jpg</picture>
         <picture>https://extel.com.ua/content/images/6/11882461872055_+c231bb1222.jpg</picture>
@@ -2237,7 +2237,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="B0560B" available="true" group_id="18">
+    <offer id="B0560B" available="false" group_id="18">
       <article>B0560B</article>
       <name><![CDATA[Повербанк EMOS B0560B 65 W 20 000mAh чорний]]></name>
       <brand>EMOS</brand>
@@ -2245,7 +2245,7 @@
       <price_rrc>2199.00</price_rrc>
       <price>1803.18</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/43/48171999271523_+53b42a0177.jpg</picture>
         <picture>https://extel.com.ua/content/images/43/13808330358045_+e5a3919651.jpg</picture>
@@ -3714,7 +3714,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0422" available="true" group_id="47">
+    <offer id="E0422" available="false" group_id="47">
       <article>E0422</article>
       <name><![CDATA[Термометр EMOS E0422]]></name>
       <brand>EMOS</brand>
@@ -3722,7 +3722,7 @@
       <price_rrc>549.00</price_rrc>
       <price>450.18</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/3/57236644661648_+2d825b40af.jpg</picture>
         <picture>https://extel.com.ua/content/images/3/80741485967947_+7c7f4f0660.jpg</picture>
@@ -3799,7 +3799,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5523N" available="true" group_id="14">
+    <offer id="P5523N" available="false" group_id="14">
       <article>P5523N</article>
       <name><![CDATA[Механічний таймер розетка Emos P5523N 15GD/3A шуко]]></name>
       <brand>EMOS</brand>
@@ -3807,7 +3807,7 @@
       <price_rrc>249.00</price_rrc>
       <price>204.18</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/21/52307001678765_+034bad2813.jpg</picture>
         <picture>https://extel.com.ua/content/images/21/16235005000525_+a1c05fed24.jpg</picture>
@@ -4765,7 +4765,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5532" available="true" group_id="15">
+    <offer id="P5532" available="false" group_id="15">
       <article>P5532</article>
       <name><![CDATA[Розумна вологозахищена WIFI розетка EMOS P5532 GoSmart IP44]]></name>
       <brand>EMOS</brand>
@@ -4773,7 +4773,7 @@
       <price_rrc>1099.00</price_rrc>
       <price>901.2</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/20/69871593435594_+edb335ca5f.jpg</picture>
         <picture>https://extel.com.ua/content/images/20/45919837502103_+51e2f012fd.jpg</picture>
@@ -4931,7 +4931,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0558P" available="true" group_id="47">
+    <offer id="E0558P" available="false" group_id="47">
       <article>E0558P</article>
       <name><![CDATA[Цифровий термометр Emos E0558P]]></name>
       <brand>EMOS</brand>
@@ -4939,7 +4939,7 @@
       <price_rrc>699.00</price_rrc>
       <price>573.18</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/35/tsyfrovyi-termometr-emos-e0558p-96311769671569_+19fed6c31a.jpg</picture>
         <picture>https://extel.com.ua/content/images/35/tsyfrovyi-termometr-emos-e0558p-95467359695448_+73c4a6b140.jpg</picture>
@@ -5057,7 +5057,7 @@
       <description><![CDATA[Emos]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0114N" available="true" group_id="47">
+    <offer id="E0114N" available="false" group_id="47">
       <article>E0114N</article>
       <name><![CDATA[Термометр-гігрометр EMOS E0114N цифровий]]></name>
       <brand>EMOS</brand>
@@ -5065,7 +5065,7 @@
       <price_rrc>549.00</price_rrc>
       <price>450.18</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/45/termometr-hihrometr-tsyfrovyi-emos-e0114n-58545195521069_+4f74bc3d95.jpg</picture>
         <picture>https://extel.com.ua/content/images/45/termometr-hihrometr-tsyfrovyi-emos-e0114n-88180152578369_+c50039ad7f.jpg</picture>
