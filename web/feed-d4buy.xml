@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-12-14">
+<price date="2026-12-15">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="2">Батарейки, акумулятори та зарядні пристрої</category>
@@ -2924,7 +2924,7 @@
       <url>https://extel.com.ua/bezdrotovyi-dvernyi-dzvinok-emos-p5727n-220v/</url>
       <warranty>12</warranty>
     </offer>
-    <offer id="P56400S" available="true" group_id="61">
+    <offer id="P56400S" available="false" group_id="61">
       <article>P56400S</article>
       <name_ua><![CDATA[Сигналізатор CO GoSmart TCS0101W з WiFi P56400S]]></name_ua>
       <name_ru><![CDATA[Сигнализатор CO GoSmart TCS0101W с WiFi P56400S]]></name_ru>
@@ -2933,7 +2933,7 @@
       <price_rrc>1899.00</price_rrc>
       <price>1443.24</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/41/54942953609522_+c4879b6d6d.jpg</picture>
         <picture>https://extel.com.ua/content/images/41/72574532167831_+4748587f99.jpg</picture>
@@ -6477,7 +6477,7 @@
       <description_ua><![CDATA[Emos]]></description_ua>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0522" available="true" group_id="47">
+    <offer id="E0522" available="false" group_id="47">
       <article>E0522</article>
       <name_ua><![CDATA[Цифровий термометр-гігрометр EMOS E0522]]></name_ua>
       <name_ru><![CDATA[Цифровой термометр-гигрометр EMOS E0522]]></name_ru>
@@ -6486,7 +6486,7 @@
       <price_rrc>599.00</price_rrc>
       <price>455.22</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/5/25983386277637_+3d6151ad44.jpg</picture>
         <picture>https://extel.com.ua/content/images/5/49014425327438_+63b23bc22b.jpg</picture>
