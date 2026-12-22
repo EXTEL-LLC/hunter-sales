@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-12-21">
+<price date="2026-12-22">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="3">Електромонтажні вироби та ізоляційні матеріали</category>
@@ -7312,7 +7312,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0522" available="false" group_id="47">
+    <offer id="E0522" available="true" group_id="47">
       <article>E0522</article>
       <name><![CDATA[Цифровий термометр-гігрометр EMOS E0522]]></name>
       <brand>EMOS</brand>
@@ -7320,7 +7320,7 @@
       <price_rrc>599.00</price_rrc>
       <price>491.16</price>
       <currencyId>грн</currencyId>
-      <available>Немає в наявності</available>
+      <available>В наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/5/25983386277637_+3d6151ad44.jpg</picture>
         <picture>https://extel.com.ua/content/images/5/49014425327438_+63b23bc22b.jpg</picture>
@@ -7464,7 +7464,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E0558W" available="true" group_id="47">
+    <offer id="E0558W" available="false" group_id="47">
       <article>E0558W</article>
       <name><![CDATA[Бездротовий цифровий термометр Emos E0558W]]></name>
       <brand>EMOS</brand>
@@ -7472,7 +7472,7 @@
       <price_rrc>1099.00</price_rrc>
       <price>901.2</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/36/bezdrotovyi-tsyfrovyi-termometr-emos-e0558w-75794780745563_+1c78620741.jpg</picture>
         <picture>https://extel.com.ua/content/images/36/bezdrotovyi-tsyfrovyi-termometr-emos-e0558w-84136810835670_+5fa3920402.jpg</picture>
@@ -7568,7 +7568,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="E8625" available="true" group_id="46">
+    <offer id="E8625" available="false" group_id="46">
       <article>E8625</article>
       <name><![CDATA[Метеостанція з бездротовим датчиком EMOS E8625]]></name>
       <brand>EMOS</brand>
@@ -7576,7 +7576,7 @@
       <price_rrc>2999.00</price_rrc>
       <price>2459.16</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/48/34229488330820_+6162d966fb.jpg</picture>
         <picture>https://extel.com.ua/content/images/48/62223371783416_+85d5a07adf.jpg</picture>
