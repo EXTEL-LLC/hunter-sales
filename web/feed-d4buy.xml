@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-12-22">
+<price date="2026-12-23">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="3">Електромонтажні вироби та ізоляційні матеріали</category>
@@ -10796,7 +10796,7 @@ PIR-датчики є <strong>безобслуговувальними</strong>,
 <p>Якщо ви використовуєте розетку як термостат, розміщуйте її в місці з вільною циркуляцією повітря та без прямого сонячного світла. Термостат підтримує режими опалення та охолодження.</p>]]></description_ru>
       <warranty>12</warranty>
     </offer>
-    <offer id="P56300" available="true" group_id="61">
+    <offer id="P56300" available="false" group_id="61">
       <article>P56300</article>
       <name_ua><![CDATA[Датчик сповіщувач вогню EMOS P56300]]></name_ua>
       <name_ru><![CDATA[Датчик-извещатель пламени EMOS P56300]]></name_ru>
@@ -10805,7 +10805,7 @@ PIR-датчики є <strong>безобслуговувальними</strong>,
       <price_rrc>499.00</price_rrc>
       <price>379.26</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/39/93065181456176_+7f30e69da6.jpg</picture>
         <picture>https://extel.com.ua/content/images/39/65722158607024_+06b0bbaa8e.jpg</picture>
@@ -10982,7 +10982,7 @@ P56402 можна встановити на стіну або розмістит
 </ul> <p>Датчик газу <strong>EMOS P56450</strong> — це просте та ефективне рішення для захисту дому від небезпечних витоків газу та спокою вашої родини.</p>]]></description_ru>
       <warranty>12</warranty>
     </offer>
-    <offer id="P56500S" available="true" group_id="61">
+    <offer id="P56500S" available="false" group_id="61">
       <article>P56500S</article>
       <name_ua><![CDATA[Датчик диму GoSmart TS380C-HW з WiFi P56500S]]></name_ua>
       <name_ru><![CDATA[Датчик дыма GoSmart TS380C-HW с WiFi P56500S]]></name_ru>
@@ -10991,7 +10991,7 @@ P56402 можна встановити на стіну або розмістит
       <price_rrc>1599.00</price_rrc>
       <price>1215.24</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/46/57684956649140_+3e291f27b7.jpg</picture>
         <picture>https://extel.com.ua/content/images/46/92331542374221_+a82543e7e3.jpg</picture>
