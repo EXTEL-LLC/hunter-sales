@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-12-23">
+<price date="2026-12-24">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="3">Електромонтажні вироби та ізоляційні матеріали</category>
@@ -2818,7 +2818,7 @@
 <p>Три розетки дозволяють одночасно підключати кілька електроприладів, а вимикач забезпечує швидке та легке управління електроживленням, роблячи пристрій практичним для дому, офісу або майстерні.</p> <p><strong>Подовжувач P1321 1,5 м</strong> – надійне, безпечне та комфортне рішення для будь-яких умов.</p>]]></description_ru>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC1321R" available="true" group_id="12">
+    <offer id="PC1321R" available="false" group_id="12">
       <article>PC1321R</article>
       <name_ua><![CDATA[Мережевий подовжувач Emos PC1321R 3 розетки 1,5 м 1,5 мм²]]></name_ua>
       <name_ru><![CDATA[Сетевой удлинитель Emos PC1321R 3 розетки 1,5 м 1,5 мм²]]></name_ru>
@@ -2827,7 +2827,7 @@
       <price_rrc>369.00</price_rrc>
       <price>243.54</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/5/82204562040057_+d891b13ce9.jpg</picture>
         <picture>https://extel.com.ua/content/images/5/11999024883295_+167d0015b2.jpg</picture>
