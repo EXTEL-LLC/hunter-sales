@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-12-25">
+<price date="2026-12-28">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="3">Електромонтажні вироби та ізоляційні матеріали</category>
@@ -100,7 +100,7 @@
     </offer>
     <offer id="P08215" available="true" group_id="11">
       <article>P08215</article>
-      <name><![CDATA[Мережевий подовжувач на котушці Emos P08215 4 розетки 15 м 1,5 мм² з led прожектором гума/неопрен 16 А 3680 Вт з заземленням]]></name>
+      <name><![CDATA[Мережевий подовжувач на котушці Emos P08215 4 розетки 15 м 1,5 мм² з led прожектором гума/неопрен 13 А 3000 Вт з заземленням]]></name>
       <brand>EMOS</brand>
       <categoryId>11</categoryId>
       <price_rrc>5099.00</price_rrc>
@@ -451,6 +451,9 @@
       <pictures>
         <picture>https://extel.com.ua/content/images/7/27902345202673_+fa9fb77301.jpg</picture>
         <picture>https://extel.com.ua/content/images/7/97057901410529_+f538ae80b8.jpg</picture>
+        <picture>https://extel.com.ua/content/images/7/podovzhuvach-na-kotushtsi-emos-p09240m-4-rozetky-40-m-pvkh-25686263291755_+470eadc3ba.png</picture>
+        <picture>https://extel.com.ua/content/images/7/podovzhuvach-na-kotushtsi-emos-p09240m-4-rozetky-40-m-pvkh-45029175015641_+92f874f2f2.png</picture>
+        <picture>https://extel.com.ua/content/images/7/podovzhuvach-na-kotushtsi-emos-p09240m-4-rozetky-40-m-pvkh-52811214628947_+9b82406ba6.png</picture>
         <picture>https://extel.com.ua/content/images/7/72041849604614_+8225896276.jpg</picture>
         <picture>https://extel.com.ua/content/images/7/11377444835908_+fcbfa8e4ac.jpg</picture>
         <picture>https://extel.com.ua/content/images/7/67396377705302_+b22fbcf16a.jpg</picture>
@@ -458,6 +461,7 @@
         <picture>https://extel.com.ua/content/images/7/45440598965371_+ee45c14f11.jpg</picture>
         <picture>https://extel.com.ua/content/images/7/74723340553395_+8a6b364af8.jpg</picture>
         <picture>https://extel.com.ua/content/images/7/21416561886421_+0432496449.jpg</picture>
+        <picture>https://extel.com.ua/content/images/7/podovzhuvach-na-kotushtsi-emos-p09240m-4-rozetky-40-m-pvkh-29741656776355_+f59f7d2806.jpg</picture>
       </pictures>
       <url>https://extel.com.ua/podovzhuvach-na-kotushtsi-emos-p09240m-4-rozetky-40-m-pvkh/</url>
       <description><![CDATA[0]]></description>
@@ -490,7 +494,7 @@
     </offer>
     <offer id="P19221" available="true" group_id="11">
       <article>P19221</article>
-      <name><![CDATA[Мережевий подовжувач на котушці Emos P19221 4 розетки 50 м 3х2,5 мм² гума 16 А 3680 Вт з заземленням]]></name>
+      <name><![CDATA[Мережевий подовжувач на котушці Emos P19221 4 розетки 50 м 3х2,5 мм² гума 15 А 3500 Вт із заземленням]]></name>
       <brand>EMOS</brand>
       <categoryId>11</categoryId>
       <price_rrc>11999.00</price_rrc>
@@ -785,6 +789,9 @@
       <pictures>
         <picture>https://extel.com.ua/content/images/46/14586443680699_+55e48a1113.jpg</picture>
         <picture>https://extel.com.ua/content/images/46/16706694986100_+88b83c6a7f.jpg</picture>
+        <picture>https://extel.com.ua/content/images/46/merezhevyi-podovzhuvach-emos-p01215r-1-rozetky-15-m.-26132954228707_+69735a79b0.png</picture>
+        <picture>https://extel.com.ua/content/images/46/merezhevyi-podovzhuvach-emos-p01215r-1-rozetky-15-m.-17762696982233_+3f9dd89383.png</picture>
+        <picture>https://extel.com.ua/content/images/46/merezhevyi-podovzhuvach-emos-p01215r-1-rozetky-15-m.-34456679318886_+c9c9bd6408.png</picture>
         <picture>https://extel.com.ua/content/images/46/59780511538924_+02fa176be9.jpg</picture>
         <picture>https://extel.com.ua/content/images/46/55028187607512_+630b91509c.jpg</picture>
         <picture>https://extel.com.ua/content/images/46/50475289951893_+604ede8162.jpg</picture>
@@ -827,7 +834,8 @@
       <pictures>
         <picture>https://extel.com.ua/content/images/49/61800276985216_+f5ac1f2e7e.jpg</picture>
         <picture>https://extel.com.ua/content/images/49/39197958840199_+ab56eb93fc.jpg</picture>
-        <picture>https://extel.com.ua/content/images/49/12393081757464_+9707ddd3cf.jpg</picture>
+        <picture>https://extel.com.ua/content/images/49/merezhevyi-podovzhuvach-emos-p01220r-1-rozetky-20-m.-28100669244177_+9e17d287e5.png</picture>
+        <picture>https://extel.com.ua/content/images/49/merezhevyi-podovzhuvach-emos-p01220r-1-rozetky-20-m.-53859272426050_+df38b08531.png</picture>
         <picture>https://extel.com.ua/content/images/49/50488578045048_+c15f930d54.jpg</picture>
         <picture>https://extel.com.ua/content/images/49/42431042631843_+5e963241bb.jpg</picture>
         <picture>https://extel.com.ua/content/images/49/75409908313642_+ce6ead0c1e.jpg</picture>
@@ -848,6 +856,9 @@
       <available>В наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/50/59108121239783_+e637eb4609.jpg</picture>
+        <picture>https://extel.com.ua/content/images/50/merezhevyi-podovzhuvach-emos-p01225r-1-rozetky-25-m.-78821176819085_+a1b60e8704.png</picture>
+        <picture>https://extel.com.ua/content/images/50/merezhevyi-podovzhuvach-emos-p01225r-1-rozetky-25-m.-85957200359056_+c0179cd7e4.png</picture>
+        <picture>https://extel.com.ua/content/images/50/merezhevyi-podovzhuvach-emos-p01225r-1-rozetky-25-m.-14828128134043_+e1e470c102.png</picture>
         <picture>https://extel.com.ua/content/images/50/53295612259100_+c6a62bb744.jpg</picture>
         <picture>https://extel.com.ua/content/images/50/30140479866649_+a7cfc36c56.jpg</picture>
         <picture>https://extel.com.ua/content/images/50/48396081234853_+8fa0ec6a92.jpg</picture>
@@ -2231,11 +2242,15 @@
       <currencyId>грн</currencyId>
       <available>В наявності</available>
       <pictures>
+        <picture>https://extel.com.ua/content/images/39/merezhevyi-podovzhuvach-emos-p1622-6-rozetok-2-m.-50675185465225_+34392dc112.jpg</picture>
         <picture>https://extel.com.ua/content/images/39/87828742029129_+7fb0677062.jpg</picture>
         <picture>https://extel.com.ua/content/images/39/38895240913756_+4d2bb4b68d.jpg</picture>
-        <picture>https://extel.com.ua/content/images/39/86046395741955_+7d5c4585ff.jpg</picture>
         <picture>https://extel.com.ua/content/images/39/95662633094671_+6d42f6bb3b.jpg</picture>
         <picture>https://extel.com.ua/content/images/39/61149146825853_+bd70d885ad.jpg</picture>
+        <picture>https://extel.com.ua/content/images/39/merezhevyi-podovzhuvach-emos-p1622-6-rozetok-2-m.-66774069957641_+9b2874f610.jpg</picture>
+        <picture>https://extel.com.ua/content/images/39/merezhevyi-podovzhuvach-emos-p1622-6-rozetok-2-m.-42962647540254_+c1f34276bf.jpg</picture>
+        <picture>https://extel.com.ua/content/images/39/merezhevyi-podovzhuvach-emos-p1622-6-rozetok-2-m.-40793028907349_+c32692dcbf.jpg</picture>
+        <picture>https://extel.com.ua/content/images/39/merezhevyi-podovzhuvach-emos-p1622-6-rozetok-2-m.-36365106881103_+d80af63d7b.jpg</picture>
       </pictures>
       <url>https://extel.com.ua/merezhevyi-podovzhuvach-emos-p1622-6-rozetok-2-m./</url>
       <description><![CDATA[0]]></description>
@@ -2357,7 +2372,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="PC1423R" available="true" group_id="12">
+    <offer id="PC1423R" available="false" group_id="12">
       <article>PC1423R</article>
       <name><![CDATA[Мережевий подовжувач Emos PC1423R 4 розетки 3 м 16 А 3680 Вт 3х1.5 мм² з заземленням]]></name>
       <brand>EMOS</brand>
@@ -2365,7 +2380,7 @@
       <price_rrc>549.00</price_rrc>
       <price>428.22</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/7/45009338389730_+6103b0e198.jpg</picture>
         <picture>https://extel.com.ua/content/images/7/13086705170693_+3bd51c524d.jpg</picture>
@@ -3899,8 +3914,8 @@
       <pictures>
         <picture>https://extel.com.ua/content/images/28/45504033642116_+e3befc49d5.jpg</picture>
         <picture>https://extel.com.ua/content/images/28/48613887556311_+6837de0926.jpg</picture>
-        <picture>https://extel.com.ua/content/images/28/12505919324062_+518e78fe4c.jpg</picture>
-        <picture>https://extel.com.ua/content/images/28/42836682852120_+77014684d6.jpg</picture>
+        <picture>https://extel.com.ua/content/images/28/universalnyi-usb-gan-zariadnyi-prystrii-emos-v02g20-1xusb-a-1xub-c-20w-220v-pd-44369022994596_+9dd24e9459.png</picture>
+        <picture>https://extel.com.ua/content/images/28/universalnyi-usb-gan-zariadnyi-prystrii-emos-v02g20-1xusb-a-1xub-c-20w-220v-pd-15680525446447_+88f7928bb8.png</picture>
         <picture>https://extel.com.ua/content/images/28/88078369941549_+29585e45a7.jpg</picture>
         <picture>https://extel.com.ua/content/images/28/16778995315892_+309fafdfe7.jpg</picture>
         <picture>https://extel.com.ua/content/images/28/63617035475577_+6e7a1984b1.jpg</picture>
@@ -3959,8 +3974,8 @@
       <pictures>
         <picture>https://extel.com.ua/content/images/31/60751955863745_+b2480d4548.jpg</picture>
         <picture>https://extel.com.ua/content/images/31/77372620310730_+a8077a087e.jpg</picture>
-        <picture>https://extel.com.ua/content/images/31/72088236991549_+89b31c0cff.jpg</picture>
-        <picture>https://extel.com.ua/content/images/31/91013107213505_+29ae9cd057.jpg</picture>
+        <picture>https://extel.com.ua/content/images/31/universalnyi-usb-gan-zariadnyi-prystrii-emos-v05g65-1xusb-a-2xub-c-65w-220v-pd-31887162991838_+b2373fc6a0.png</picture>
+        <picture>https://extel.com.ua/content/images/31/universalnyi-usb-gan-zariadnyi-prystrii-emos-v05g65-1xusb-a-2xub-c-65w-220v-pd-74596888428030_+d0afa29ffc.png</picture>
         <picture>https://extel.com.ua/content/images/31/16415568202009_+023e0d00c3.jpg</picture>
         <picture>https://extel.com.ua/content/images/31/88219624087892_+7597f6a1ad.jpg</picture>
         <picture>https://extel.com.ua/content/images/31/77166574128887_+ace2f07def.jpg</picture>
@@ -3989,9 +4004,9 @@
       <pictures>
         <picture>https://extel.com.ua/content/images/32/70420337698510_+1faa476946.jpg</picture>
         <picture>https://extel.com.ua/content/images/32/53485975000527_+adedf7e6b4.jpg</picture>
-        <picture>https://extel.com.ua/content/images/32/96883480466580_+75d65d44d8.jpg</picture>
-        <picture>https://extel.com.ua/content/images/32/29046283577165_+04eb2702ae.jpg</picture>
-        <picture>https://extel.com.ua/content/images/32/87855449437064_+9f4657bd6e.jpg</picture>
+        <picture>https://extel.com.ua/content/images/32/universalnyi-usb-gan-zariadnyi-prystrii-emos-v06g120-1xusb-a-3xub-c-120w-220v-pd-57394287184254_+91fb78641c.png</picture>
+        <picture>https://extel.com.ua/content/images/32/universalnyi-usb-gan-zariadnyi-prystrii-emos-v06g120-1xusb-a-3xub-c-120w-220v-pd-86798481937990_+3d1037c520.png</picture>
+        <picture>https://extel.com.ua/content/images/32/universalnyi-usb-gan-zariadnyi-prystrii-emos-v06g120-1xusb-a-3xub-c-120w-220v-pd-28735999508496_+a2ad2ccbd2.png</picture>
         <picture>https://extel.com.ua/content/images/32/13868627424915_+f50f9f3a0d.jpg</picture>
         <picture>https://extel.com.ua/content/images/32/33584231581398_+e4de73fa82.jpg</picture>
         <picture>https://extel.com.ua/content/images/32/79198030459751_+65f8b51900.jpg</picture>
@@ -4942,11 +4957,11 @@
       <pictures>
         <picture>https://extel.com.ua/content/images/17/59085077988786_+253a352e5f.jpg</picture>
         <picture>https://extel.com.ua/content/images/17/73875048643715_+3378dce83c.jpg</picture>
-        <picture>https://extel.com.ua/content/images/17/78632915198154_+bd68cf195c.jpg</picture>
+        <picture>https://extel.com.ua/content/images/17/likhtar-led-emos-p3122-3000lm-li-ion-5000-mah-ruchn.metal.fokus-53329953506229_+0c8aa1bf90.png</picture>
         <picture>https://extel.com.ua/content/images/17/42605585830392_+4da34eb4ed.jpg</picture>
-        <picture>https://extel.com.ua/content/images/17/13241625796159_+63328b822b.jpg</picture>
-        <picture>https://extel.com.ua/content/images/17/74411131895415_+fb11946863.jpg</picture>
-        <picture>https://extel.com.ua/content/images/17/43015579988491_+4c6615ba2f.jpg</picture>
+        <picture>https://extel.com.ua/content/images/17/likhtar-led-emos-p3122-3000lm-li-ion-5000-mah-ruchn.metal.fokus-93657137273583_+2d7cbc4dbc.png</picture>
+        <picture>https://extel.com.ua/content/images/17/likhtar-led-emos-p3122-3000lm-li-ion-5000-mah-ruchn.metal.fokus-61980046767094_+7cc7e46be4.png</picture>
+        <picture>https://extel.com.ua/content/images/17/likhtar-led-emos-p3122-3000lm-li-ion-5000-mah-ruchn.metal.fokus-31570626867930_+a7e742b9f8.png</picture>
         <picture>https://extel.com.ua/content/images/17/40337167732315_+fac1b4c2bf.jpg</picture>
         <picture>https://extel.com.ua/content/images/17/59710362340350_+2b489a7c78.jpg</picture>
         <picture>https://extel.com.ua/content/images/17/99954978964065_+3978733aad.jpg</picture>
@@ -5582,8 +5597,7 @@
       <available>В наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/40/71931347085165_+575126f806.jpg</picture>
-        <picture>https://extel.com.ua/content/images/40/24268973872748_+010e33aec5.jpg</picture>
-        <picture>https://extel.com.ua/content/images/40/69609592223167_+1ea4bd2e3d.jpg</picture>
+        <picture>https://extel.com.ua/content/images/40/likhtar-led-emos-p4542-900lm-li-ion-prozhektor.plast.-93472037151767_+67beabd2c8.png</picture>
         <picture>https://extel.com.ua/content/images/40/29866034384088_+1c48f202f5.jpg</picture>
         <picture>https://extel.com.ua/content/images/40/59121865226144_+a7dc7b6570.jpg</picture>
         <picture>https://extel.com.ua/content/images/40/40213073047641_+7bdab25a12.jpg</picture>
@@ -5693,9 +5707,9 @@
       <available>В наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/23/49155973106504_+b3b5872573.jpg</picture>
-        <picture>https://extel.com.ua/content/images/23/58547395435137_+5e93b18b9f.jpg</picture>
-        <picture>https://extel.com.ua/content/images/23/33700369008280_+74dd571c0c.jpg</picture>
-        <picture>https://extel.com.ua/content/images/23/12790088899397_+ee51cdf5f4.jpg</picture>
+        <picture>https://extel.com.ua/content/images/23/likhtar-led-emos-p3210-1w-55lm-2aaa-ruchn.plast-76522947605174_+5a3fd2663a.png</picture>
+        <picture>https://extel.com.ua/content/images/23/likhtar-led-emos-p3210-1w-55lm-2aaa-ruchn.plast-44110500154650_+094c155f42.png</picture>
+        <picture>https://extel.com.ua/content/images/23/likhtar-led-emos-p3210-1w-55lm-2aaa-ruchn.plast-88902986162529_+2fde1e2479.png</picture>
         <picture>https://extel.com.ua/content/images/23/31635389194386_+d260f92b7f.jpg</picture>
         <picture>https://extel.com.ua/content/images/23/88629517986714_+9910ca9a5d.jpg</picture>
         <picture>https://extel.com.ua/content/images/23/57278710805375_+87cc3f376e.jpg</picture>
@@ -5864,7 +5878,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4703" available="true" group_id="34">
+    <offer id="P4703" available="false" group_id="34">
       <article>P4703</article>
       <name><![CDATA[Лiхтар ручний Emos P4703 75 Lm 3×AAA пластик фокус]]></name>
       <brand>EMOS</brand>
@@ -5872,7 +5886,7 @@
       <price_rrc>359.00</price_rrc>
       <price>302.58</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/45/55538695332433_+16028f94d5.jpg</picture>
         <picture>https://extel.com.ua/content/images/45/52421852961244_+a214e255ed.jpg</picture>
@@ -5949,9 +5963,9 @@
       <pictures>
         <picture>https://extel.com.ua/content/images/48/56497764668150_+7adb892ed5.jpg</picture>
         <picture>https://extel.com.ua/content/images/48/94716771583109_+1f7c133a5c.jpg</picture>
-        <picture>https://extel.com.ua/content/images/48/40737566850847_+6f0130b505.jpg</picture>
-        <picture>https://extel.com.ua/content/images/48/34382195285936_+29b545d1c2.jpg</picture>
-        <picture>https://extel.com.ua/content/images/48/43563907552988_+f9655ab766.jpg</picture>
+        <picture>https://extel.com.ua/content/images/48/likhtar-led-emos-p3536-3w-220lm-3aaa-nalob.plast.-42278239499240_+9974dfa4c0.png</picture>
+        <picture>https://extel.com.ua/content/images/48/likhtar-led-emos-p3536-3w-220lm-3aaa-nalob.plast.-57305357892755_+0125f8d582.png</picture>
+        <picture>https://extel.com.ua/content/images/48/likhtar-led-emos-p3536-3w-220lm-3aaa-nalob.plast.-30181808949215_+902214d3ee.png</picture>
         <picture>https://extel.com.ua/content/images/48/69776225756213_+1da66287b4.jpg</picture>
         <picture>https://extel.com.ua/content/images/48/45086702811959_+54aea7179c.jpg</picture>
         <picture>https://extel.com.ua/content/images/48/15690174932481_+0f08f9c98d.jpg</picture>
@@ -5994,7 +6008,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P3538" available="true" group_id="37">
+    <offer id="P3538" available="false" group_id="37">
       <article>P3538</article>
       <name><![CDATA[Лiхтар налобний Emos P3538 110 Lm 3×AAА пластик]]></name>
       <brand>EMOS</brand>
@@ -6002,7 +6016,7 @@
       <price_rrc>139.00</price_rrc>
       <price>108.42</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/50/43985513746837_+1d95166c0b.jpg</picture>
         <picture>https://extel.com.ua/content/images/50/36322348101165_+fccd3b1e23.jpg</picture>
@@ -6211,7 +6225,7 @@
     </offer>
     <offer id="P3545" available="true" group_id="37">
       <article>P3545</article>
-      <name><![CDATA[Ліхтар налобний акумуляторний Emos P3545 175 Lm 800 mAh Li-Ion]]></name>
+      <name><![CDATA[Ліхтар налобний акумуляторний Emos P3545 175 Lm 800 mAh Li-Pol]]></name>
       <brand>EMOS</brand>
       <categoryId>37</categoryId>
       <price_rrc>499.00</price_rrc>
@@ -6304,7 +6318,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4724" available="true" group_id="34">
+    <offer id="P4724" available="false" group_id="34">
       <article>P4724</article>
       <name><![CDATA[Світлодіодний акумуляторний міні ліхтарик-брелок EMOS P4724 100 Lm Li-pol 200 mAh]]></name>
       <brand>EMOS</brand>
@@ -6312,7 +6326,7 @@
       <price_rrc>350.00</price_rrc>
       <price>286.98</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/30/86161253473239_+ce217abc8e.jpg</picture>
         <picture>https://extel.com.ua/content/images/30/70620817696395_+8d7b7986aa.jpg</picture>
@@ -6436,7 +6450,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4726" available="true" group_id="34">
+    <offer id="P4726" available="false" group_id="34">
       <article>P4726</article>
       <name><![CDATA[Світлодіодний ліхтарик EMOS P4726 з чохлом та пакетами пластиковий 25 лм 3× LR44]]></name>
       <brand>EMOS</brand>
@@ -6444,7 +6458,7 @@
       <price_rrc>229.00</price_rrc>
       <price>187.8</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/20/98919724384004_+f2cbd16b02.jpg</picture>
         <picture>https://extel.com.ua/content/images/20/12560387292447_+eaa9e02065.jpg</picture>
@@ -6788,9 +6802,8 @@
       <available>В наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/12/58908843868318_+34b4718996.jpg</picture>
-        <picture>https://extel.com.ua/content/images/12/78213900221177_+d3642b144d.jpg</picture>
-        <picture>https://extel.com.ua/content/images/12/18412743731953_+bca427ddae.jpg</picture>
-        <picture>https://extel.com.ua/content/images/12/58594470656112_+3be792542d.jpg</picture>
+        <picture>https://extel.com.ua/content/images/12/svitlodiodnyi-avariinyi-svitylnyk-nessi-3w-3h-ip65-zn1110-89548368721037_+3fb4d8e851.png</picture>
+        <picture>https://extel.com.ua/content/images/12/svitlodiodnyi-avariinyi-svitylnyk-nessi-3w-3h-ip65-zn1110-85948854869620_+2a5dfc36ce.png</picture>
         <picture>https://extel.com.ua/content/images/12/55207565619025_+d8e1749b68.jpg</picture>
         <picture>https://extel.com.ua/content/images/12/59578911651101_+bac4037a44.jpg</picture>
         <picture>https://extel.com.ua/content/images/12/48891176704248_+3740e8d4cd.jpg</picture>
@@ -7226,11 +7239,11 @@
         <picture>https://extel.com.ua/content/images/3/93242134098815_+b4cfbd15c2.jpg</picture>
         <picture>https://extel.com.ua/content/images/3/99078330064991_+06010ab21d.jpg</picture>
         <picture>https://extel.com.ua/content/images/3/73111717591906_+114636bc3c.jpg</picture>
-        <picture>https://extel.com.ua/content/images/3/57608428917638_+72e35dcadf.jpg</picture>
-        <picture>https://extel.com.ua/content/images/3/83859675727520_+a5b72f28d6.jpg</picture>
-        <picture>https://extel.com.ua/content/images/3/27400596528571_+cd53ab937e.jpg</picture>
-        <picture>https://extel.com.ua/content/images/3/34675754426645_+eec67bb6ae.jpg</picture>
-        <picture>https://extel.com.ua/content/images/3/89420592939421_+e775e53557.jpg</picture>
+        <picture>https://extel.com.ua/content/images/3/led-lampa-dlia-roslyn-emos-z7904-7w-z-taimerom-12111272228053_+a7ce397564.png</picture>
+        <picture>https://extel.com.ua/content/images/3/led-lampa-dlia-roslyn-emos-z7904-7w-z-taimerom-80469041312436_+0e639622b7.png</picture>
+        <picture>https://extel.com.ua/content/images/3/led-lampa-dlia-roslyn-emos-z7904-7w-z-taimerom-39758708873498_+85ec403291.png</picture>
+        <picture>https://extel.com.ua/content/images/3/led-lampa-dlia-roslyn-emos-z7904-7w-z-taimerom-12350162474445_+5e6b42df27.png</picture>
+        <picture>https://extel.com.ua/content/images/3/led-lampa-dlia-roslyn-emos-z7904-7w-z-taimerom-25871288304594_+fb36863d30.png</picture>
         <picture>https://extel.com.ua/content/images/3/88236340234627_+f439fdbf8e.jpg</picture>
         <picture>https://extel.com.ua/content/images/3/52129409365566_+00b96fd10e.jpg</picture>
         <picture>https://extel.com.ua/content/images/3/56689058992153_+ab2bcc34b0.jpg</picture>
@@ -8851,7 +8864,7 @@
       <pictures>
         <picture>https://extel.com.ua/content/images/4/88185760385246_+d17f8eb503.jpg</picture>
         <picture>https://extel.com.ua/content/images/4/79011682276142_+4344949aab.jpg</picture>
-        <picture>https://extel.com.ua/content/images/4/81385663796082_+6614fe7518.jpg</picture>
+        <picture>https://extel.com.ua/content/images/4/multymetr-emos-m0391n-19507976375548_+f0316be0da.png</picture>
         <picture>https://extel.com.ua/content/images/4/69023424033225_+6f9d13cacc.jpg</picture>
         <picture>https://extel.com.ua/content/images/4/91200787739967_+97a12aa834.jpg</picture>
         <picture>https://extel.com.ua/content/images/4/88404670747814_+8378d6629a.jpg</picture>
@@ -8861,6 +8874,7 @@
         <picture>https://extel.com.ua/content/images/4/51436469971392_+4f3f384686.jpg</picture>
         <picture>https://extel.com.ua/content/images/4/61114283330765_+5f6606a342.jpg</picture>
         <picture>https://extel.com.ua/content/images/4/67892832313995_+ff28f01922.jpg</picture>
+        <picture>https://extel.com.ua/content/images/4/multymetr-emos-m0391n-91814890439819_+39264211e9.jpg</picture>
         <picture>https://extel.com.ua/content/images/4/92173606513475_+5f7f49386a.jpg</picture>
       </pictures>
       <url>https://extel.com.ua/multymetr-emos-m0391n/</url>
@@ -9622,7 +9636,7 @@
     </offer>
     <offer id="P56500S" available="false" group_id="61">
       <article>P56500S</article>
-      <name><![CDATA[Датчик диму GoSmart TS380C-HW з WiFi P56500S]]></name>
+      <name><![CDATA[Датчик диму EMOS P56500S з WiFi]]></name>
       <brand>EMOS</brand>
       <categoryId>61</categoryId>
       <price_rrc>1599.00</price_rrc>
@@ -9632,9 +9646,9 @@
       <pictures>
         <picture>https://extel.com.ua/content/images/46/57684956649140_+3e291f27b7.jpg</picture>
         <picture>https://extel.com.ua/content/images/46/92331542374221_+a82543e7e3.jpg</picture>
-        <picture>https://extel.com.ua/content/images/46/42760828849799_+ad9884eed9.jpg</picture>
-        <picture>https://extel.com.ua/content/images/46/67663107318987_+b86ffbbb1e.jpg</picture>
-        <picture>https://extel.com.ua/content/images/46/51010777627243_+42fb9122e6.jpg</picture>
+        <picture>https://extel.com.ua/content/images/46/detektor-dymu-gosmart-ts380c-hw-z-wifi-p56500s-17736657332036_+7169d91523.png</picture>
+        <picture>https://extel.com.ua/content/images/46/detektor-dymu-gosmart-ts380c-hw-z-wifi-p56500s-58668741977296_+2eced1f436.png</picture>
+        <picture>https://extel.com.ua/content/images/46/detektor-dymu-gosmart-ts380c-hw-z-wifi-p56500s-60869754942714_+3c891a4f11.png</picture>
         <picture>https://extel.com.ua/content/images/46/39463623065314_+ebdce1558f.jpg</picture>
         <picture>https://extel.com.ua/content/images/46/73746457358062_+77f130ae5b.jpg</picture>
         <picture>https://extel.com.ua/content/images/46/31011103573407_+d4d522db8e.jpg</picture>
@@ -9654,7 +9668,7 @@
         <picture>https://extel.com.ua/content/images/46/12056334485371_+3046f4cfe8.jpg</picture>
         <picture>https://extel.com.ua/content/images/46/29970216223054_+1be30c7c16.jpg</picture>
       </pictures>
-      <url>https://extel.com.ua/detektor-dymu-gosmart-ts380c-hw-z-wifi-p56500s/</url>
+      <url>https://extel.com.ua/datchyk-dymu-emos-p56500s-z-wifi/</url>
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
@@ -9705,14 +9719,14 @@
       <pictures>
         <picture>https://extel.com.ua/content/images/14/25558081361060_+5d5e57785b.jpg</picture>
         <picture>https://extel.com.ua/content/images/14/37886627419814_+d3489d544c.jpg</picture>
-        <picture>https://extel.com.ua/content/images/14/60990760883218_+792413ba93.jpg</picture>
-        <picture>https://extel.com.ua/content/images/14/40782196020393_+43d587dad0.jpg</picture>
-        <picture>https://extel.com.ua/content/images/14/25567949720207_+69a2064990.jpg</picture>
-        <picture>https://extel.com.ua/content/images/14/31547652085214_+3dc6347101.jpg</picture>
-        <picture>https://extel.com.ua/content/images/14/67434127399330_+fca62cbe20.jpg</picture>
-        <picture>https://extel.com.ua/content/images/14/48331760995086_+1f402bf698.jpg</picture>
-        <picture>https://extel.com.ua/content/images/14/83141520335365_+406b3acd82.jpg</picture>
-        <picture>https://extel.com.ua/content/images/14/78867027409445_+145b1d5740.jpg</picture>
+        <picture>https://extel.com.ua/content/images/14/pidlohovyi-prohramovanyi-drotovyi-wifi-termostat-gosmart-p56s01f-58680432079637_+49881f023f.png</picture>
+        <picture>https://extel.com.ua/content/images/14/pidlohovyi-prohramovanyi-drotovyi-wifi-termostat-gosmart-p56s01f-54790717304947_+f68a9166fc.png</picture>
+        <picture>https://extel.com.ua/content/images/14/pidlohovyi-prohramovanyi-drotovyi-wifi-termostat-gosmart-p56s01f-30781980858028_+b7a0b35508.png</picture>
+        <picture>https://extel.com.ua/content/images/14/pidlohovyi-prohramovanyi-drotovyi-wifi-termostat-gosmart-p56s01f-24151438461636_+27f54d3136.png</picture>
+        <picture>https://extel.com.ua/content/images/14/pidlohovyi-prohramovanyi-drotovyi-wifi-termostat-gosmart-p56s01f-77937672560735_+0a128644f1.png</picture>
+        <picture>https://extel.com.ua/content/images/14/pidlohovyi-prohramovanyi-drotovyi-wifi-termostat-gosmart-p56s01f-42340201060525_+dbd12bbe1f.png</picture>
+        <picture>https://extel.com.ua/content/images/14/pidlohovyi-prohramovanyi-drotovyi-wifi-termostat-gosmart-p56s01f-40194395242117_+ada74291d1.png</picture>
+        <picture>https://extel.com.ua/content/images/14/pidlohovyi-prohramovanyi-drotovyi-wifi-termostat-gosmart-p56s01f-76786129328165_+785e993b17.png</picture>
         <picture>https://extel.com.ua/content/images/14/22839110091109_+ce84d2cbb3.jpg</picture>
         <picture>https://extel.com.ua/content/images/14/58628434766875_+f2d954dde2.jpg</picture>
         <picture>https://extel.com.ua/content/images/14/58611131123525_+05400d29e1.jpg</picture>
@@ -9723,6 +9737,8 @@
         <picture>https://extel.com.ua/content/images/14/18102042037438_+93cd0c3fb4.jpg</picture>
         <picture>https://extel.com.ua/content/images/14/38427369031867_+14810fc062.jpg</picture>
         <picture>https://extel.com.ua/content/images/14/74404724160467_+7e4128d6b3.jpg</picture>
+        <picture>https://extel.com.ua/content/images/14/pidlohovyi-prohramovanyi-drotovyi-wifi-termostat-gosmart-p56s01f-94644352315856_+466795c411.jpg</picture>
+        <picture>https://extel.com.ua/content/images/14/pidlohovyi-prohramovanyi-drotovyi-wifi-termostat-gosmart-p56s01f-83014115533052_+f107dcf42b.jpg</picture>
       </pictures>
       <url>https://extel.com.ua/pidlohovyi-prohramovanyi-drotovyi-wifi-termostat-gosmart-p56s01f/</url>
       <description><![CDATA[0]]></description>
@@ -9912,68 +9928,6 @@
         <picture>https://extel.com.ua/content/images/7/47997659246006_+3f87c3db95.jpg</picture>
       </pictures>
       <url>https://extel.com.ua/svitlodiodnyi-prozhektor-lori-chornyi-kruhlyi-45-vt-cct-zv1164/</url>
-      <description><![CDATA[0]]></description>
-      <warranty>12</warranty>
-    </offer>
-    <offer id="ZAB901" available="true" group_id="85">
-      <article>ZAB901</article>
-      <name><![CDATA[Світильник LED EMOS ZAB901 20W 2200Lm IP20 4000K MINO лінійний]]></name>
-      <brand>EMOS</brand>
-      <categoryId>85</categoryId>
-      <price_rrc>386.00</price_rrc>
-      <price>316.5</price>
-      <currencyId>грн</currencyId>
-      <available>В наявності</available>
-      <pictures>
-        <picture>https://extel.com.ua/content/images/6/46915436696944_+f772036ae4.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/17800742586975_+ac4ebd64b9.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/45001550137130_+c42777b1a1.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/71425253274214_+123f95682f.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/36179879910936_+dd1793f189.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/32601321602268_+5e84d60503.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/51193948552010_+d65c4e90b3.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/86394179261166_+fb9ce70bc8.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/70703507702031_+6dc90d2f2a.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/19127373031820_+09ebde25f7.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/25977133482536_+efb57a1b9c.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/49738601692014_+a94cd503d9.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/54304717377534_+2da5e126b6.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/22791108081416_+84d84921fc.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/39389883069039_+78c5313d9f.jpg</picture>
-        <picture>https://extel.com.ua/content/images/6/29418783093411_+a857403b4c.jpg</picture>
-      </pictures>
-      <url>https://extel.com.ua/liniinyi-svitlodiodnyi-svitylnyk-mino-20-vt-neitralno-bilyi-zab901/</url>
-      <description><![CDATA[0]]></description>
-      <warranty>12</warranty>
-    </offer>
-    <offer id="ZAB902" available="true" group_id="85">
-      <article>ZAB902</article>
-      <name><![CDATA[Світильник LED EMOS ZAB902 40W 4400Lm IP20 4000K MINO лінійний]]></name>
-      <brand>EMOS</brand>
-      <categoryId>85</categoryId>
-      <price_rrc>699.00</price_rrc>
-      <price>573.18</price>
-      <currencyId>грн</currencyId>
-      <available>В наявності</available>
-      <pictures>
-        <picture>https://extel.com.ua/content/images/7/89565639161793_+a3e30636e2.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/36414170800504_+d37d8243d0.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/18718004464342_+957e0fcda6.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/89319952676447_+6742cf74da.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/83646026397300_+f3ec32cf86.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/91677102746746_+4d405916c5.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/83724475838319_+09c42a73ec.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/46182653600029_+1d3008a5a3.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/63113187411499_+648c23961c.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/12781179069151_+0d11eac716.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/93170061791516_+880ae8f872.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/20870945045696_+68109d8423.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/63610471905499_+4524f39281.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/43083437460139_+56f22562ec.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/11640881517832_+3e526d7812.jpg</picture>
-        <picture>https://extel.com.ua/content/images/7/95765182929803_+ebf76a9205.jpg</picture>
-      </pictures>
-      <url>https://extel.com.ua/liniinyi-svitlodiodnyi-svitylnyk-mino-40-vt-neitralno-bilyi-zab902/</url>
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
@@ -10308,40 +10262,6 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="ZM5192" available="true" group_id="85">
-      <article>ZM5192</article>
-      <name><![CDATA[Розумний світлодіодний світильник GoSmart, стельовий, круглий, 45 Вт, CCT, з регульованою яскравістю, WiFi ZM5192]]></name>
-      <brand>EMOS</brand>
-      <categoryId>85</categoryId>
-      <price_rrc>4046.00</price_rrc>
-      <price>3317.7</price>
-      <currencyId>грн</currencyId>
-      <available>В наявності</available>
-      <pictures>
-        <picture>https://extel.com.ua/content/images/27/88875034818060_+71c2383e5d.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/76797192181244_+9059d7eb68.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/96989065662540_+175022a241.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/72650066729325_+a35afc1b1c.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/73621999563982_+77717e30c9.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/63042769763953_+be29f838c4.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/31893440616174_+82cc4f92e3.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/82995940684253_+8b0e821626.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/16187781851376_+cbd09f9160.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/67375607417720_+0ac89ddb47.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/12426486754927_+42d90c73a4.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/79964685047286_+79c2b3abb0.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/80237802565845_+614de31700.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/29278800909669_+b92a472aed.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/19337857589986_+bd08647675.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/99314985013272_+d4be9fca57.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/93876239366673_+7ecb8972b1.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/25424926433324_+d20729b1aa.jpg</picture>
-        <picture>https://extel.com.ua/content/images/27/41996344884976_+6a0d2af30d.jpg</picture>
-      </pictures>
-      <url>https://extel.com.ua/rozumnyi-svitlodiodnyi-svitylnyk-gosmart-stelovyi-kruhlyi-45-vt-cct-z-rehulovanoiu-yaskravistiu-wifi-zm5192/</url>
-      <description><![CDATA[0]]></description>
-      <warranty>12</warranty>
-    </offer>
     <offer id="ZM5233" available="false" group_id="85">
       <article>ZM5233</article>
       <name><![CDATA[Світлодіодний накладний світильник NEXXO, круглий, срібний, 12,5 Вт, зі змінною CCT ZM5233]]></name>
@@ -10460,71 +10380,6 @@
         <picture>https://extel.com.ua/content/images/46/45847401115298_+27831924b2.jpg</picture>
       </pictures>
       <url>https://extel.com.ua/svitlodiodnyi-nakladnyi-svitylnyk-nexxo-kvadratnyi-sribnyi-21-vt-zi-zminnoiu-cct-zm6243/</url>
-      <description><![CDATA[0]]></description>
-      <warranty>12</warranty>
-    </offer>
-    <offer id="ZT3021" available="true" group_id="90">
-      <article>ZT3021</article>
-      <name><![CDATA[Світильник LED EMOS ZT3021 18W 2340Lm IP65 4000K DUSTY лінійний]]></name>
-      <brand>EMOS</brand>
-      <categoryId>90</categoryId>
-      <price_rrc>659.00</price_rrc>
-      <price>540.36</price>
-      <currencyId>грн</currencyId>
-      <available>В наявності</available>
-      <pictures>
-        <picture>https://extel.com.ua/content/images/20/20106638828880_+75bdd8fd0d.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/86801520834000_+fcb258cbaf.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/64550757477096_+4636f14585.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/93417227995863_+4c0e71ae00.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/56339638173679_+b3c4355911.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/84732590961273_+1b8bc7e61f.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/63265745529226_+a21af5e085.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/13548979863759_+ac45e83073.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/85196893138138_+f2291d34d7.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/16694573897967_+242a912403.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/94829719428174_+cf02fae1a6.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/47745872731052_+5ff6576f02.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/84748955935534_+57fab60e02.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/98306912216392_+bb7c476df7.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/30104907699534_+d71f07778d.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/16258534351826_+4dceb55cc8.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/45487015825524_+f7435a34b6.jpg</picture>
-        <picture>https://extel.com.ua/content/images/20/85719640181143_+73b9a7faa0.jpg</picture>
-      </pictures>
-      <url>https://extel.com.ua/svitlodiodnyi-pylozakhysnyi-svitylnyk-dusty-18w-neitralno-bilyi-ip65-2340-lm-zt3021/</url>
-      <description><![CDATA[0]]></description>
-      <warranty>12</warranty>
-    </offer>
-    <offer id="ZT3121" available="true" group_id="90">
-      <article>ZT3121</article>
-      <name><![CDATA[Світильник LED EMOS ZT3121 36W 4680Lm IP65 4000K DUSTY лінійний]]></name>
-      <brand>EMOS</brand>
-      <categoryId>90</categoryId>
-      <price_rrc>1039.00</price_rrc>
-      <price>852</price>
-      <currencyId>грн</currencyId>
-      <available>В наявності</available>
-      <pictures>
-        <picture>https://extel.com.ua/content/images/21/21214351889051_+5edd2296a7.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/54397413072849_+0bdef10c3a.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/33032877032784_+2586baa14b.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/71814564605612_+0ee56cdb79.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/90914598422531_+3ed0e484cb.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/86170445090686_+cece8a740b.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/51136555965962_+c9a059226d.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/90406072072144_+929229d7b2.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/35994925109366_+b978df4c57.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/76631109103300_+3d04523a11.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/78263512524606_+fe0dae23ee.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/71232577736976_+682e101054.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/61333630794449_+a70efe701d.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/94078902364271_+ffe83a9fa7.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/87457034359951_+b6c073b9c2.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/40922638969861_+69a214b3d9.jpg</picture>
-        <picture>https://extel.com.ua/content/images/21/14728787042700_+48dfbe6c3b.jpg</picture>
-      </pictures>
-      <url>https://extel.com.ua/svitlodiodnyi-pylozakhysnyi-svitylnyk-dusty-36w-neitralno-bilyi-ip65-4680-lm-zt3121/</url>
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
