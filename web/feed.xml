@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-12-28">
+<price date="2026-12-29">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="3">Електромонтажні вироби та ізоляційні матеріали</category>
@@ -66,7 +66,7 @@
     <category id="95" parentId="92">USB-зарядки та блоки живлення</category>
   </categories>
   <offers>
-    <offer id="J0803" available="true" group_id="86">
+    <offer id="J0803" available="false" group_id="86">
       <article>J0803</article>
       <name><![CDATA[Антена універсальна EMOS J0803 DVB-T2, FM, DAB, фільтр LTE/4G/5G]]></name>
       <brand>EMOS</brand>
@@ -74,7 +74,7 @@
       <price_rrc>3216.00</price_rrc>
       <price>2637.12</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/39/95457740162451_+6a29707a61.jpg</picture>
         <picture>https://extel.com.ua/content/images/39/63973818382537_+445ab9b10f.jpg</picture>
@@ -1381,7 +1381,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0423R" available="true" group_id="12">
+    <offer id="P0423R" available="false" group_id="12">
       <article>P0423R</article>
       <name><![CDATA[Мережевий подовжувач Emos P0423R 4 розетки 3 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name>
       <brand>EMOS</brand>
@@ -1389,7 +1389,7 @@
       <price_rrc>449.00</price_rrc>
       <price>368.16</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/30/48019321278458_+1f696ea7a5.jpg</picture>
         <picture>https://extel.com.ua/content/images/30/72405276157478_+fe6e184a5a.jpg</picture>
@@ -4105,7 +4105,7 @@
     </offer>
     <offer id="A1398.2" available="true" group_id="27">
       <article>A1398.2</article>
-      <name><![CDATA[Вимикач EMOS A1398.2 настінний зовнішній прохідний IP54]]></name>
+      <name><![CDATA[Вимикач EMOS A1398.2 настінний зовнішній перехресний IP54]]></name>
       <brand>EMOS</brand>
       <categoryId>27</categoryId>
       <price_rrc>199.00</price_rrc>
@@ -4531,7 +4531,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="F6301" available="true" group_id="32">
+    <offer id="F6301" available="false" group_id="32">
       <article>F6301</article>
       <name><![CDATA[Двостороння нанострічка EMOS F6301 19 мм / 3 м прозора з повторним використанням]]></name>
       <brand>EMOS</brand>
@@ -4539,7 +4539,7 @@
       <price_rrc>109.00</price_rrc>
       <price>89.4</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/16/96075338229412_+37258641d0.jpg</picture>
         <picture>https://extel.com.ua/content/images/16/37177611092568_+416e5dea24.jpg</picture>
@@ -6193,7 +6193,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4008" available="true" group_id="39">
+    <offer id="P4008" available="false" group_id="39">
       <article>P4008</article>
       <name><![CDATA[Лiхтар кемпінговий Emos P4008 215 Lm 3×AА пластик]]></name>
       <brand>EMOS</brand>
@@ -6201,7 +6201,7 @@
       <price_rrc>749.00</price_rrc>
       <price>614.16</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/20/37996741168686_+f5c372a51c.jpg</picture>
         <picture>https://extel.com.ua/content/images/20/80734038301962_+c3d8cda419.jpg</picture>
@@ -6659,7 +6659,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="GS11111" available="true" group_id="81">
+    <offer id="GS11111" available="false" group_id="81">
       <article>GS11111</article>
       <name><![CDATA[Датчик руху Emos GS11111 PIR IP20 1200 W]]></name>
       <brand>EMOS</brand>
@@ -6667,7 +6667,7 @@
       <price_rrc>399.00</price_rrc>
       <price>327.18</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/44/datchyk-rukhu-emos-gs11111-pir-ip20-1200-w-53411761214878_+fb951052e9.jpg</picture>
         <picture>https://extel.com.ua/content/images/44/datchyk-rukhu-emos-gs11111-pir-ip20-1200-w-83966618107207_+15533c2c3f.jpg</picture>
@@ -9159,7 +9159,7 @@
       <description><![CDATA[0]]></description>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5614" available="true" group_id="79">
+    <offer id="P5614" available="false" group_id="79">
       <article>P5614</article>
       <name><![CDATA[Терморегулятор EMOS P5614 кімнатний ручний бездротовий]]></name>
       <brand>EMOS</brand>
@@ -9167,7 +9167,7 @@
       <price_rrc>3399.00</price_rrc>
       <price>2787.18</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/33/61292603855151_+2946484afc.jpg</picture>
         <picture>https://extel.com.ua/content/images/33/51238226394820_+3c7bd6f55f.jpg</picture>
