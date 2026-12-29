@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<price date="2026-12-28">
+<price date="2026-12-29">
   <categories>
     <category id="1">Подовжувачі, кабельні котушки та аксесуари</category>
     <category id="3">Електромонтажні вироби та ізоляційні матеріали</category>
@@ -66,7 +66,7 @@
     <category id="95" parentId="92">USB-зарядки та блоки живлення</category>
   </categories>
   <offers>
-    <offer id="J0803" available="true" group_id="86">
+    <offer id="J0803" available="false" group_id="86">
       <article>J0803</article>
       <name_ua><![CDATA[Антена універсальна EMOS J0803 DVB-T2, FM, DAB, фільтр LTE/4G/5G]]></name_ua>
       <name_ru><![CDATA[Антенна универсальная EMOS J0803 DVB-T2, FM, DAB, фильтр LTE/4G/5G]]></name_ru>
@@ -75,7 +75,7 @@
       <price_rrc>3216.00</price_rrc>
       <price>2174.22</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/39/95457740162451_+6a29707a61.jpg</picture>
         <picture>https://extel.com.ua/content/images/39/63973818382537_+445ab9b10f.jpg</picture>
@@ -1845,7 +1845,7 @@
 </p>]]></description_ru>
       <warranty>12</warranty>
     </offer>
-    <offer id="P0423R" available="true" group_id="12">
+    <offer id="P0423R" available="false" group_id="12">
       <article>P0423R</article>
       <name_ua><![CDATA[Мережевий подовжувач Emos P0423R 4 розетки 3 м 1,5 мм² 16 А 3680 Вт з заземленням]]></name_ua>
       <name_ru><![CDATA[Сетевой удлинитель Emos P0423R 4 розетки 3 м 1,5 мм² 16 А 3680 Вт с заземлением]]></name_ru>
@@ -1854,7 +1854,7 @@
       <price_rrc>449.00</price_rrc>
       <price>314.28</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/30/48019321278458_+1f696ea7a5.jpg</picture>
         <picture>https://extel.com.ua/content/images/30/72405276157478_+fe6e184a5a.jpg</picture>
@@ -5275,8 +5275,8 @@
     </offer>
     <offer id="A1398.2" available="true" group_id="27">
       <article>A1398.2</article>
-      <name_ua><![CDATA[Вимикач EMOS A1398.2 настінний зовнішній прохідний IP54]]></name_ua>
-      <name_ru><![CDATA[Выключатель EMOS A1398.2 настенный внешний проходной IP54]]></name_ru>
+      <name_ua><![CDATA[Вимикач EMOS A1398.2 настінний зовнішній перехресний IP54]]></name_ua>
+      <name_ru><![CDATA[Выключатель EMOS A1398.2 настенный перекрестный внешний IP54]]></name_ru>
       <brand>EMOS</brand>
       <categoryId>27</categoryId>
       <price_rrc>199.00</price_rrc>
@@ -5592,7 +5592,7 @@
 	<li><strong>Захисні контакти (заземлення)</strong> &mdash; розетки німецького типу (Schuko) для безпечного підключення приладів з вилкою із заземленням.</li>
 	<li><strong>Внутрішня проводка</strong> &mdash; розетки вже з&#39;єднані між собою, тому підключати живлення потрібно лише один раз.</li>
 	<li><strong>Гвинтові затискачі</strong> забезпечують надійне з&#39;єднання проводів.</li>
-	<li><strong>Монтаж на стіну</strong>, стильний біло-чорний колір.</li>
+	<li><strong>Монтаж на стіну</strong>, стильний сіро-чорний колір.</li>
 	<li><strong>Номінальний струм 16 А, напруга 250 В~.</strong></li>
 </ul>
 
@@ -5634,7 +5634,7 @@
 		</tr>
 		<tr>
 			<td>Колір</td>
-			<td>Біло-чорний</td>
+			<td>Сіро-чорний</td>
 		</tr>
 		<tr>
 			<td>Розміри (В &times; Ш &times; Г)</td>
@@ -5865,7 +5865,7 @@
 </ul> <p><img alt="" height="759" loading="lazy" src="https://www.extel.com.ua/content/uploads/images/inshot_20260319_194257363.jpg" width="1250" /></p> <p><img alt="" height="759" loading="lazy" src="https://www.extel.com.ua/content/uploads/images/inshot_20260319_194432682.jpg" width="1250" /></p>]]></description_ru>
       <warranty>12</warranty>
     </offer>
-    <offer id="F6301" available="true" group_id="32">
+    <offer id="F6301" available="false" group_id="32">
       <article>F6301</article>
       <name_ua><![CDATA[Двостороння нанострічка EMOS F6301 19 мм / 3 м прозора з повторним використанням]]></name_ua>
       <name_ru><![CDATA[Двусторонняя нанолента EMOS F6301 19 мм / 3 м прозрачная с возможностью повторного использования]]></name_ru>
@@ -5874,7 +5874,7 @@
       <price_rrc>109.00</price_rrc>
       <price>69.3</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/16/96075338229412_+37258641d0.jpg</picture>
         <picture>https://extel.com.ua/content/images/16/37177611092568_+416e5dea24.jpg</picture>
@@ -7897,7 +7897,7 @@
       <description_ru><![CDATA[<h2>Кемпінговий ліхтар COB LED P4006 &mdash; 300 люмен надійного світла для дому та природи</h2> <p>Потрібне потужне та просте рішення для освітлення під час відпочинку або відключення електроенергії? <strong>P4006</strong> забезпечує яскравість до <strong>300 люмен</strong> і рівномірно освітлює простір на відстані до <strong>15 метрів</strong>. Ідеально підходить для дачі, кемпінгу, гаража чи використання вдома як резервне джерело світла.</p> <p>Сучасний <strong>COB-світлодіод</strong> створює м&rsquo;яке, широке освітлення без різких тіней. Ліхтар працює в режимі 100% потужності до <strong>5 годин</strong>, забезпечуючи стабільне світло там, де воно справді потрібне.</p> <p>Живлення від трьох батарейок <strong>AA (LR6, 1,5 В)</strong> робить його незалежним від електромережі. Міцний пластиковий корпус стійкий до ударів і розрахований на активне використання.</p> <p>Завдяки зручному <strong>гачку</strong> та вбудованому <strong>магніту</strong> ліхтар можна підвісити в наметі, закріпити на металевій поверхні або встановити у зручному місці для рівномірного освітлення.</p> <p>Лаконічний чорний дизайн підкреслює практичність моделі. <strong>P4006</strong> &mdash; це компактне, потужне та надійне світло, яке завжди стане у пригоді.</p>]]></description_ru>
       <warranty>12</warranty>
     </offer>
-    <offer id="P4008" available="true" group_id="39">
+    <offer id="P4008" available="false" group_id="39">
       <article>P4008</article>
       <name_ua><![CDATA[Лiхтар кемпінговий Emos P4008 215 Lm 3×AА пластик]]></name_ua>
       <name_ru><![CDATA[Фонарь кемпинговый Emos P4008 215 Lm 3×AА пластик]]></name_ru>
@@ -7906,7 +7906,7 @@
       <price_rrc>749.00</price_rrc>
       <price>524.28</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/20/37996741168686_+f5c372a51c.jpg</picture>
         <picture>https://extel.com.ua/content/images/20/80734038301962_+c3d8cda419.jpg</picture>
@@ -8604,7 +8604,7 @@ PIR-датчики є <strong>безобслуговувальними</strong>,
 </ul> <p><img alt="" height="759" loading="lazy" src="https://www.extel.com.ua/content/uploads/images/inshot_20260319_190457217.jpg" width="1250" /></p> <p>Мікрохвильовий датчик забезпечує <strong>максимальний комфорт, безпеку та ефективне управління енергією</strong> в будь-якому просторі. Завдяки передовій мікрохвильовій технології він <strong>реагує швидко та з високою чутливістю</strong>, навіть крізь тонкі перешкоди, такі як двері чи скло. На виявлення не впливає температура навколишнього середовища, що забезпечує стабільну та надійну роботу за різних умов. Він надійно<strong> виявляє рухи людини та негайно активує</strong> освітлення або інші підключені пристрої &mdash; саме там, де виявлено активність. Окрім освітлення, мікрохвильовий датчик також<strong> може керувати вентиляцією, системами безпеки чи іншими електричними пристроями</strong>, що робить його універсальним рішенням для сучасної та розумної автоматизації як внутрішніх, так і зовнішніх приміщень.&nbsp;</p> <p><img alt="" height="759" loading="lazy" src="https://www.extel.com.ua/content/uploads/images/inshot_20260319_190721659.jpg" width="1250" /></p> <p>Датчик руху розроблений<strong> для швидкого та легкого встановлення</strong>. Його конструкція для поверхневого монтажу дозволяє легко монтувати його на стіні або стелі без складних налаштувань або спеціальних інструментів. Завдяки інтуїтивно зрозумілому підключенню та можливості безпосереднього підключення до стандартної розетки, ви можете одразу почати використовувати датчик.&nbsp;</p>]]></description_ru>
       <warranty>12</warranty>
     </offer>
-    <offer id="GS11111" available="true" group_id="81">
+    <offer id="GS11111" available="false" group_id="81">
       <article>GS11111</article>
       <name_ua><![CDATA[Датчик руху Emos GS11111 PIR IP20 1200 W]]></name_ua>
       <name_ru><![CDATA[Датчик движения Emos GS11111 PIR IP20 1200 W]]></name_ru>
@@ -8613,7 +8613,7 @@ PIR-датчики є <strong>безобслуговувальними</strong>,
       <price_rrc>399.00</price_rrc>
       <price>279.3</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/44/datchyk-rukhu-emos-gs11111-pir-ip20-1200-w-53411761214878_+fb951052e9.jpg</picture>
         <picture>https://extel.com.ua/content/images/44/datchyk-rukhu-emos-gs11111-pir-ip20-1200-w-83966618107207_+15533c2c3f.jpg</picture>
@@ -12060,7 +12060,7 @@ LED-настільна лампа KATIE
       <description_ru><![CDATA[<p><strong>Бездротовий приймач для OpenTherm‑термостатів EMOS (P5611OT / P56S11 / P56A11)</strong></p> <p>Цей <strong>бездротовий приймач</strong> є необхідним доповненням для програмованих OpenTherm‑термостатів EMOS, таких як P5611OT, P56S11 або P56A11. Він забезпечує надійне <strong>керування опалювальним обладнанням</strong> на основі сигналів від термостата, що дозволяє точно підтримувати комфортну температуру у приміщенні.</p> <p><strong>Стабільний звʼязок та надійна робота</strong></p> <p>Приймач працює на частоті <strong>868 МГц</strong> і забезпечує стабільний звʼязок з термостатом на відстані до <strong>100 м у відкритому просторі</strong>. Це гарантує впевнений прийом сигналів навіть при встановленні обладнання у різних кімнатах або на великій площі.</p> <p><strong>Робота з OpenTherm</strong></p> <p>Підтримка протоколу <strong>OpenTherm</strong> дозволяє передавати термостату не лише команду увімкнення/вимкнення, а й <strong>інформацію про теплові потреби</strong> системи. Це дає змогу котлу або іншому обладнанню плавно регулювати потужність, оптимізуючи енергоспоживання та підвищуючи ефективність опалення.</p> <p><strong>Сумісність і сумісні моделі</strong></p> <p>Приймач сумісний з такими бездротовими OpenTherm‑термостатами EMOS як <strong>P5611OT</strong>, <strong>P56S11</strong> та <strong>P56A11</strong>, що дозволяє гнучко комбінувати його у складі сучасних систем опалення та холодопостачання.</p> <p><strong>Просте підключення та монтаж</strong></p> <p>Пристрій легко встановлюється в електричну мережу та налаштовується для роботи з термостатом без необхідності прокладання складних проводів. Завдяки простому підключенню монтаж займає мінімум часу.</p> <p><strong>Надійне керування опаленням</strong></p> <p>Завдяки бездротовому приймачу ви отримуєте <strong>гнучке керування режими опалення</strong>, стабільну роботу системи та кращий температурний комфорт у будинку чи офісі.</p>]]></description_ru>
       <warranty>12</warranty>
     </offer>
-    <offer id="P5614" available="true" group_id="79">
+    <offer id="P5614" available="false" group_id="79">
       <article>P5614</article>
       <name_ua><![CDATA[Терморегулятор EMOS P5614 кімнатний ручний бездротовий]]></name_ua>
       <name_ru><![CDATA[Терморегулятор EMOS P5614 комнатный ручной беспроводной]]></name_ru>
@@ -12069,7 +12069,7 @@ LED-настільна лампа KATIE
       <price_rrc>3399.00</price_rrc>
       <price>2379.3</price>
       <currencyId>грн</currencyId>
-      <available>В наявності</available>
+      <available>Немає в наявності</available>
       <pictures>
         <picture>https://extel.com.ua/content/images/33/61292603855151_+2946484afc.jpg</picture>
         <picture>https://extel.com.ua/content/images/33/51238226394820_+3c7bd6f55f.jpg</picture>
